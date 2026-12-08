@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ícono de lanzamiento fallback para densidad hdpi (API < 26) -->
+<!-- Para producción, reemplaza este archivo con un PNG de 72x72 píxeles -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@color/steam_navy_canvas" />
+    <item
+        android:drawable="@drawable/ic_launcher_foreground"
+        android:gravity="center" />
+</layer-list>

@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/cardRow"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="10dp"
+    android:clickable="true"
+    android:focusable="true"
+    app:cardBackgroundColor="@color/steam_card_surface"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="2dp"
+    app:strokeColor="@color/steam_card_stroke"
+    app:strokeWidth="1dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Fila Principal: Datos del Integrante -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingHorizontal="10dp"
+            android:paddingVertical="12dp">
+
+            <!-- Columna 1: Fotografía -->
+            <FrameLayout
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_marginEnd="8dp">
+
+                <ImageView
+                    android:id="@+id/ivFoto"
+                    android:layout_width="44dp"
+                    android:layout_height="44dp"
+                    android:layout_gravity="center"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/ic_avatar_default"
+                    android:contentDescription="@string/col_foto" />
+
+            </FrameLayout>
+
+            <!-- Columna 2: Nombre y Rol -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="3.2"
+                android:layout_marginEnd="6dp"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/tvNombre"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/steam_text_primary"
+                    android:textSize="13sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tvRol"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:textColor="@color/steam_text_muted"
+                    android:textSize="11sp" />
+
+            </LinearLayout>
+
+            <!-- Columna 3: Matrícula -->
+            <TextView
+                android:id="@+id/tvMatricula"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="2.0"
+                android:layout_marginEnd="6dp"
+                android:gravity="center"
+                android:textColor="@color/steam_cyan_accent"
+                android:textSize="12sp"
+                android:textStyle="bold" />
+
+            <!-- Columna 4: Porcentaje de Participación -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1.6"
+                android:gravity="center"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/tvPorcentaje"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/bg_steam_badge"
+                    android:paddingHorizontal="8dp"
+                    android:paddingVertical="3dp"
+                    android:textColor="@color/steam_online_green"
+                    android:textSize="11sp"
+                    android:textStyle="bold" />
+
+                <!-- Mini barra de porcentaje -->
+                <LinearLayout
+                    android:layout_width="56dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="3dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <com.google.android.material.progressindicator.LinearProgressIndicator
+                        android:id="@+id/miniProgressBase"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:max="100"
+                        android:progress="100"
+                        app:trackThickness="4dp"
+                        app:indicatorColor="@color/steam_online_green"
+                        app:trackColor="@color/steam_slate_variant"
+                        app:trackCornerRadius="2dp" />
+
+                    <com.google.android.material.progressindicator.LinearProgressIndicator
+                        android:id="@+id/miniProgressExtra"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:layout_marginStart="2dp"
+                        android:max="100"
+                        android:progress="0"
+                        app:trackThickness="4dp"
+                        app:indicatorColor="@color/steam_action_blue"
+                        app:trackColor="@color/steam_slate_variant"
+                        app:trackCornerRadius="2dp"
+                        android:visibility="gone" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!-- Barra de Acciones (visible para dueño o admin) -->
+        <LinearLayout
+            android:id="@+id/layoutBotonesAccion"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#151E28"
+            android:gravity="end|center_vertical"
+            android:orientation="horizontal"
+            android:paddingHorizontal="10dp"
+            android:paddingVertical="6dp"
+            android:visibility="gone">
+
+            <!-- Botón Cambiar Participación (Solo Admin) -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnModificarPorcentaje"
+                style="@style/Widget.MaterialComponents.Button.TextButton"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:layout_marginEnd="6dp"
+                android:paddingHorizontal="8dp"
+                android:text="@string/btn_modificar_participacion"
+                android:textColor="@color/steam_online_green"
+                android:textSize="11sp"
+                android:visibility="gone" />
+
+            <!-- Botón Editar -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnEditar"
+                style="@style/Widget.MaterialComponents.Button.TextButton"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:layout_marginEnd="4dp"
+                android:paddingHorizontal="8dp"
+                android:text="@string/btn_editar"
+                android:textColor="@color/steam_cyan_accent"
+                android:textSize="11sp"
+                app:icon="@drawable/ic_edit_24dp"
+                app:iconSize="14dp"
+                app:iconTint="@color/steam_cyan_accent" />
+
+            <!-- Botón Eliminar -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnEliminar"
+                style="@style/Widget.MaterialComponents.Button.TextButton"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:paddingHorizontal="8dp"
+                android:text="@string/btn_eliminar"
+                android:textColor="@color/steam_red_delete"
+                android:textSize="11sp"
+                app:icon="@drawable/ic_delete_24dp"
+                app:iconSize="14dp"
+                app:iconTint="@color/steam_red_delete" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</com.google.android.material.card.MaterialCardView>

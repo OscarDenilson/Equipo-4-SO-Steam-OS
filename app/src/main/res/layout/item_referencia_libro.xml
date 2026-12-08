@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="16dp"
+    app:cardBackgroundColor="@color/steam_card_surface"
+    app:cardCornerRadius="14dp"
+    app:cardElevation="3dp"
+    app:strokeColor="@color/steam_card_stroke"
+    app:strokeWidth="1dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Fila superior: Ícono de libro, Categoría y Título -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:layout_width="28dp"
+                android:layout_height="28dp"
+                android:src="@drawable/ic_menu_book_24dp"
+                app:tint="@color/steam_cyan_accent"
+                android:contentDescription="Libro de Texto" />
+
+            <TextView
+                android:id="@+id/tvCategoriaLibro"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:background="@drawable/bg_steam_badge"
+                android:paddingHorizontal="8dp"
+                android:paddingVertical="3dp"
+                android:text="SISTEMAS OPERATIVOS"
+                android:textColor="@color/steam_cyan_accent"
+                android:textSize="10sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.06" />
+
+            <View
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:layout_weight="1" />
+
+            <TextView
+                android:id="@+id/tvAnioBadge"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_steam_badge"
+                android:paddingHorizontal="8dp"
+                android:paddingVertical="3dp"
+                android:text="2018"
+                android:textColor="@color/steam_online_green"
+                android:textSize="10sp"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+        <!-- Título del Libro -->
+        <TextView
+            android:id="@+id/tvTituloLibro"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="Operating System Concepts"
+            android:textColor="@color/steam_text_primary"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <!-- Autores y Edición -->
+        <TextView
+            android:id="@+id/tvAutoresEdicionLibro"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="Silberschatz, A., Galvin, P. B., &amp; Gagne, G. • 10.ª edición"
+            android:textColor="@color/steam_text_secondary"
+            android:textSize="13sp" />
+
+        <!-- Editorial e ISBN -->
+        <TextView
+            android:id="@+id/tvEditorialIsbnLibro"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:text="John Wiley &amp; Sons • ISBN: 978-1-119-32091-3"
+            android:textColor="@color/steam_text_muted"
+            android:textSize="12sp" />
+
+        <!-- Caja de Cita Oficial en Formato APA -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_table_header"
+            android:orientation="vertical"
+            android:padding="12dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="REFERENCIA OFICIAL:"
+                    android:textColor="@color/steam_cyan_accent"
+                    android:textSize="10sp"
+                    android:textStyle="bold"
+                    android:letterSpacing="0.08" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="LIBRO DE TEXTO"
+                    android:textColor="@color/steam_online_green"
+                    android:textSize="9sp"
+                    android:textStyle="bold" />
+
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/tvCitaApaLibro"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:text="Silberschatz, A., Galvin, P. B., &amp; Gagne, G. (2018). Operating system concepts (10th ed.). John Wiley &amp; Sons."
+                android:textColor="@color/steam_text_primary"
+                android:textSize="13sp"
+                android:lineSpacingExtra="3dp" />
+
+        </LinearLayout>
+
+        <!-- Área de Aplicación en la App -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="APLICACIÓN EN EL PROYECTO Y LA APLICACIÓN:"
+                android:textColor="@color/steam_text_muted"
+                android:textSize="10sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.06" />
+
+            <TextView
+                android:id="@+id/tvAreaAplicacionLibro"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="3dp"
+                android:text="Fundamento conceptual general de sistemas operativos..."
+                android:textColor="@color/steam_text_secondary"
+                android:textSize="12sp"
+                android:lineSpacingExtra="2dp" />
+
+        </LinearLayout>
+
+        <!-- Botón para copiar Cita APA -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnCopiarCita"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:layout_marginTop="14dp"
+            android:text="@string/btn_copiar_cita"
+            android:textColor="@color/steam_cyan_accent"
+            android:textSize="13sp"
+            app:cornerRadius="10dp"
+            app:icon="@drawable/ic_content_copy_24dp"
+            app:iconGravity="textStart"
+            app:iconTint="@color/steam_cyan_accent"
+            app:strokeColor="@color/steam_card_stroke"
+            app:strokeWidth="1dp" />
+
+    </LinearLayout>
+
+</com.google.android.material.card.MaterialCardView>

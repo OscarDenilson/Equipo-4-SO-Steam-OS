@@ -1,0 +1,118 @@
+[
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-mergeDebugResources-43:\\layout\\item_pdf.xml",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\layout\\item_pdf.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-mergeDebugResources-43:\\layout\\item_conclusion_a_mano.xml",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\layout\\item_conclusion_a_mano.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-mergeDebugResources-43:\\layout\\dialog_subir_fundamental.xml",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\layout\\dialog_subir_fundamental.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-mergeDebugResources-43:\\layout\\item_referencia_libro.xml",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\layout\\item_referencia_libro.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-mergeDebugResources-43:\\layout\\activity_conclusiones.xml",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\layout\\activity_conclusiones.xml"
+    },
+    {
+        "merged": "com.SOSteamos.androidapp-mergeDebugResources-43:/layout/activity_integrantes.xml",
+        "source": "com.SOSteamos.androidapp-main-46:/layout/activity_integrantes.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-mergeDebugResources-43:\\layout\\activity_register.xml",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\layout\\activity_register.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-mergeDebugResources-43:\\layout\\item_actividad_individual.xml",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\layout\\item_actividad_individual.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-mergeDebugResources-43:\\layout\\activity_detalle_integrante.xml",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\layout\\activity_detalle_integrante.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-mergeDebugResources-43:\\layout\\activity_splash.xml",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-mergeDebugResources-43:\\layout\\item_fundamental.xml",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\layout\\item_fundamental.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-mergeDebugResources-43:\\layout\\dialog_edit_integrante.xml",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\layout\\dialog_edit_integrante.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-mergeDebugResources-43:\\layout\\dialog_detalle_fundamental.xml",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\layout\\dialog_detalle_fundamental.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-mergeDebugResources-43:\\layout\\activity_introduccion.xml",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\layout\\activity_introduccion.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-mergeDebugResources-43:\\layout\\dialog_participacion.xml",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\layout\\dialog_participacion.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-mergeDebugResources-43:\\layout\\activity_proyecto.xml",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\layout\\activity_proyecto.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-mergeDebugResources-43:\\layout\\dialog_detalle_portada.xml",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\layout\\dialog_detalle_portada.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-mergeDebugResources-43:\\layout\\item_conclusion_personal.xml",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\layout\\item_conclusion_personal.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-mergeDebugResources-43:\\layout\\activity_integrantes.xml",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\layout\\activity_integrantes.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-mergeDebugResources-43:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-mergeDebugResources-43:\\layout\\activity_login.xml",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-mergeDebugResources-43:\\layout\\activity_referencias.xml",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\layout\\activity_referencias.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-mergeDebugResources-43:\\layout\\dialog_subir_conclusion_a_mano.xml",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\layout\\dialog_subir_conclusion_a_mano.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-mergeDebugResources-43:\\layout\\item_portada_revisada.xml",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\layout\\item_portada_revisada.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-mergeDebugResources-43:\\layout\\dialog_subir_conclusion.xml",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\layout\\dialog_subir_conclusion.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-mergeDebugResources-43:\\layout\\dialog_subir_portada.xml",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\layout\\dialog_subir_portada.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-mergeDebugResources-43:\\layout\\activity_auth_menu.xml",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\layout\\activity_auth_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-mergeDebugResources-43:\\layout\\item_integrante_tabla.xml",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\layout\\item_integrante_tabla.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-mergeDebugResources-43:\\layout\\activity_fundamentales.xml",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\layout\\activity_fundamentales.xml"
+    }
+]

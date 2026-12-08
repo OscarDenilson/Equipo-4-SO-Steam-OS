@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Pantalla de Portada: Steam OS / Equipo 4 / Sistemas Operativos -->
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/splashRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_splash_gradient"
+    android:clickable="true"
+    android:focusable="true">
+
+    <!-- Línea decorativa superior -->
+    <View
+        android:id="@+id/topLine"
+        android:layout_width="match_parent"
+        android:layout_height="3dp"
+        android:layout_alignParentTop="true"
+        android:background="@color/steam_cyan_accent" />
+
+    <!-- Logo UANL (Esquina superior izquierda) -->
+    <ImageView
+        android:id="@+id/ivLogoUanl"
+        android:layout_width="72dp"
+        android:layout_height="72dp"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentStart="true"
+        android:layout_marginTop="24dp"
+        android:layout_marginStart="20dp"
+        android:scaleType="fitCenter"
+        android:adjustViewBounds="true"
+        android:src="@drawable/logo_uanl"
+        android:contentDescription="Logo UANL" />
+
+    <!-- Logo FIME (Esquina superior derecha) -->
+    <ImageView
+        android:id="@+id/ivLogoFime"
+        android:layout_width="72dp"
+        android:layout_height="72dp"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="24dp"
+        android:layout_marginEnd="20dp"
+        android:scaleType="fitCenter"
+        android:adjustViewBounds="true"
+        android:src="@drawable/logo_fime"
+        android:contentDescription="Logo FIME" />
+
+    <!-- Contenido central -->
+    <LinearLayout
+        android:id="@+id/centerContent"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <!-- Círculo con logo Steam -->
+        <FrameLayout
+            android:layout_width="140dp"
+            android:layout_height="140dp"
+            android:layout_marginBottom="36dp">
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@drawable/bg_splash_circle" />
+
+            <ImageView
+                android:layout_width="88dp"
+                android:layout_height="88dp"
+                android:layout_gravity="center"
+                android:scaleType="fitCenter"
+                android:adjustViewBounds="true"
+                android:src="@drawable/steam_logo"
+                android:contentDescription="@string/app_name" />
+        </FrameLayout>
+
+        <!-- STEAM OS (título principal) -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/splash_title"
+            android:textColor="@color/steam_cyan_accent"
+            android:textSize="52sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.12"
+            android:fontFamily="sans-serif-condensed" />
+
+        <!-- Línea divisoria cyan -->
+        <View
+            android:layout_width="220dp"
+            android:layout_height="2dp"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="20dp"
+            android:background="@color/steam_cyan_accent"
+            android:alpha="0.6" />
+
+        <!-- EQUIPO 4 -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/splash_team"
+            android:textColor="@color/steam_text_primary"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.08" />
+
+        <!-- SISTEMAS OPERATIVOS -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/splash_subject"
+            android:textColor="@color/steam_text_secondary"
+            android:textSize="15sp"
+            android:letterSpacing="0.05" />
+
+    </LinearLayout>
+
+    <!-- "Presiona para continuar" — pulsará con animación alfa -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="64dp"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tvTapToContinue"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/splash_tap_to_continue"
+            android:textColor="@color/steam_text_muted"
+            android:textSize="13sp"
+            android:letterSpacing="0.1" />
+
+    </LinearLayout>
+
+    <!-- Línea decorativa inferior -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_alignParentBottom="true"
+        android:background="@color/steam_cyan_accent"
+        android:alpha="0.3" />
+
+</RelativeLayout>

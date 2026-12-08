@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Menú de Autenticación: Iniciar Sesión o Registrarse -->
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/steam_dark_bg"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="32dp">
+
+    <!-- Encabezado Steam -->
+    <ImageView
+        android:layout_width="72dp"
+        android:layout_height="72dp"
+        android:scaleType="fitCenter"
+        android:adjustViewBounds="true"
+        android:src="@drawable/steam_logo"
+        android:layout_marginBottom="16dp"
+        android:contentDescription="@string/app_name" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/splash_title"
+        android:textColor="@color/steam_cyan_accent"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:letterSpacing="0.1"
+        android:fontFamily="sans-serif-condensed" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:layout_marginBottom="48dp"
+        android:text="@string/auth_menu_subtitle"
+        android:textColor="@color/steam_text_muted"
+        android:textSize="13sp" />
+
+    <!-- Separador -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginBottom="40dp"
+        android:background="@color/steam_card_stroke" />
+
+    <!-- Botón: Iniciar Sesión -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnGoToLogin"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_marginBottom="16dp"
+        android:text="@string/btn_login"
+        android:textColor="@color/steam_text_primary"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        app:backgroundTint="@color/steam_action_blue"
+        app:cornerRadius="12dp"
+        app:icon="@drawable/steam_logo"
+        app:iconSize="22dp"
+        app:iconGravity="textStart"
+        app:iconTint="@null" />
+
+    <!-- Botón: Registrarse -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnGoToRegister"
+        style="@style/Widget.Material3.Button.OutlinedButton"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="@string/btn_register"
+        android:textColor="@color/steam_cyan_accent"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        app:cornerRadius="12dp"
+        app:strokeColor="@color/steam_cyan_accent"
+        app:strokeWidth="1dp" />
+
+    <!-- Botón: Explorar como Invitado -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnGuestMode"
+        style="@style/Widget.Material3.Button.TextButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="@string/btn_guest_mode"
+        android:textColor="@color/steam_cyan_accent"
+        android:textSize="13sp" />
+
+    <!-- Texto informativo -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:text="@string/auth_powered_by"
+        android:textColor="@color/steam_text_muted"
+        android:textSize="11sp"
+        android:gravity="center" />
+
+</LinearLayout>

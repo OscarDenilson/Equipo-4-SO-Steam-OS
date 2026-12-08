@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/steam_card_surface">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:id="@+id/tvDialogConclusionTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/dialog_subir_conclusion_title"
+            android:textColor="@color/steam_text_primary"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="Comparte tu conclusión y aprendizajes adquiridos en este proyecto."
+            android:textColor="@color/steam_text_secondary"
+            android:textSize="13sp" />
+
+        <!-- Nombre del Integrante -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/tilNombreConclusion"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:hint="@string/hint_conclusion_nombre"
+            app:boxStrokeColor="@color/steam_cyan_accent"
+            app:hintTextColor="@color/steam_cyan_accent">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etNombreConclusion"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="textPersonName"
+                android:textColor="@color/steam_text_primary"
+                android:textSize="14sp" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Matrícula o Rol -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/tilRolConclusion"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:hint="@string/hint_conclusion_rol"
+            app:boxStrokeColor="@color/steam_cyan_accent"
+            app:hintTextColor="@color/steam_cyan_accent">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etRolConclusion"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/steam_text_primary"
+                android:textSize="14sp" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Texto de la Conclusión -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/tilTextoConclusion"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:hint="@string/hint_conclusion_texto"
+            app:boxStrokeColor="@color/steam_cyan_accent"
+            app:hintTextColor="@color/steam_cyan_accent">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etTextoConclusion"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="top"
+                android:minLines="4"
+                android:textColor="@color/steam_text_primary"
+                android:textSize="14sp" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Botones de Acción -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:gravity="end"
+            android:orientation="horizontal">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnCancelarConclusion"
+                style="@style/Widget.Material3.Button.TextButton"
+                android:layout_width="wrap_content"
+                android:layout_height="48dp"
+                android:text="@string/btn_cancelar"
+                android:textColor="@color/steam_text_secondary" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnGuardarConclusion"
+                android:layout_width="wrap_content"
+                android:layout_height="48dp"
+                android:layout_marginStart="8dp"
+                android:text="@string/btn_guardar"
+                android:textColor="@color/steam_text_primary"
+                app:backgroundTint="@color/steam_action_blue"
+                app:cornerRadius="10dp" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

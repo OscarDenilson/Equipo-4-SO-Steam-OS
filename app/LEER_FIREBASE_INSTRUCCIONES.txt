@@ -1,0 +1,21 @@
+INSTRUCCIONES PARA CONFIGURAR FIREBASE:
+=========================================
+
+Este archivo es un placeholder. Debes reemplazarlo con el
+archivo "google-services.json" real de tu proyecto en Firebase.
+
+PASOS:
+1. Ve a https://console.firebase.google.com/
+2. Crea un nuevo proyecto (o selecciona uno existente)
+3. Agrega una aplicación Android con el nombre de paquete:
+      com.SOSteamos.androidapp
+4. Descarga el archivo "google-services.json"
+5. Coloca el archivo descargado en esta misma carpeta:
+      app/google-services.json
+   (reemplazando este archivo .txt)
+
+6. En la consola de Firebase:
+   → Authentication → Métodos de inicio de sesión
+   → Habilitar "Correo electrónico/contraseña"
+
+Sin este archivo, la app no compilará correctamente con Firebase.

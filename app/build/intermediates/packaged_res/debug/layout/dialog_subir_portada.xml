@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/steam_card_surface">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/dialog_subir_portada_title"
+            android:textColor="@color/steam_text_primary"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="Ingresa los datos de la carátula o documento oficial revisado."
+            android:textColor="@color/steam_text_secondary"
+            android:textSize="13sp" />
+
+        <!-- Título -->
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:hint="@string/hint_titulo_portada"
+            app:boxStrokeColor="@color/steam_cyan_accent"
+            app:hintTextColor="@color/steam_cyan_accent">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etTituloPortada"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/steam_text_primary"
+                android:textSize="14sp" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Actividad Asociada -->
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:hint="@string/hint_actividad_asociada"
+            app:boxStrokeColor="@color/steam_cyan_accent"
+            app:hintTextColor="@color/steam_cyan_accent">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etActividadPortada"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/steam_text_primary"
+                android:textSize="14sp" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Fecha de Revisión -->
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:hint="@string/hint_fecha_revision"
+            app:boxStrokeColor="@color/steam_cyan_accent"
+            app:hintTextColor="@color/steam_cyan_accent">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etFechaRevisionPortada"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/steam_text_primary"
+                android:textSize="14sp" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Calificación / Estatus -->
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:hint="@string/hint_calificacion"
+            app:boxStrokeColor="@color/steam_cyan_accent"
+            app:hintTextColor="@color/steam_cyan_accent">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etCalificacionPortada"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/steam_text_primary"
+                android:textSize="14sp" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Revisor -->
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:hint="@string/hint_revisor"
+            app:boxStrokeColor="@color/steam_cyan_accent"
+            app:hintTextColor="@color/steam_cyan_accent">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etRevisorPortada"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/steam_text_primary"
+                android:textSize="14sp" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Observaciones -->
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:hint="@string/hint_observaciones"
+            app:boxStrokeColor="@color/steam_cyan_accent"
+            app:hintTextColor="@color/steam_cyan_accent">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etObservacionesPortada"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minLines="2"
+                android:textColor="@color/steam_text_primary"
+                android:textSize="14sp" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Sección de Archivo PDF -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="DOCUMENTO DIGITAL (OPCIONAL)"
+            android:textColor="@color/steam_cyan_accent"
+            android:textSize="11sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.08" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSeleccionarPdfPortada"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="8dp"
+            android:text="@string/desc_subir_pdf"
+            android:textColor="@color/steam_cyan_accent"
+            app:cornerRadius="10dp"
+            app:icon="@drawable/ic_picture_as_pdf_24dp"
+            app:iconGravity="textStart"
+            app:iconTint="@color/steam_cyan_accent"
+            app:strokeColor="@color/steam_card_stroke"
+            app:strokeWidth="1dp" />
+
+        <TextView
+            android:id="@+id/tvArchivoSeleccionadoPortada"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="Ningún archivo seleccionado"
+            android:textColor="@color/steam_text_muted"
+            android:textSize="12sp" />
+
+        <!-- Botones de Acción -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:gravity="end"
+            android:orientation="horizontal">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnCancelarPortada"
+                style="@style/Widget.Material3.Button.TextButton"
+                android:layout_width="wrap_content"
+                android:layout_height="48dp"
+                android:text="@string/btn_cancelar"
+                android:textColor="@color/steam_text_secondary" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnGuardarPortada"
+                android:layout_width="wrap_content"
+                android:layout_height="48dp"
+                android:layout_marginStart="8dp"
+                android:text="@string/btn_guardar"
+                android:textColor="@color/steam_text_primary"
+                app:backgroundTint="@color/steam_action_blue"
+                app:cornerRadius="10dp" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

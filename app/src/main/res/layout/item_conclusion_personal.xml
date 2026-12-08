@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="14dp"
+    app:cardBackgroundColor="@color/steam_card_surface"
+    app:cardCornerRadius="14dp"
+    app:cardElevation="3dp"
+    app:strokeColor="@color/steam_card_stroke"
+    app:strokeWidth="1dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Cabecera: Avatar, Nombre, Rol y Fecha -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:id="@+id/ivAvatarConclusion"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:src="@drawable/ic_account_circle_24dp"
+                app:tint="@color/steam_cyan_accent"
+                android:contentDescription="Avatar Integrante" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/tvNombreConclusion"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Nombre del Integrante"
+                    android:textColor="@color/steam_text_primary"
+                    android:textSize="15.5sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tvRolConclusion"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:text="Líder de Proyecto &amp; Desarrollador"
+                    android:textColor="@color/steam_cyan_accent"
+                    android:textSize="12sp" />
+
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/tvFechaConclusion"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_steam_badge"
+                android:paddingHorizontal="6dp"
+                android:paddingVertical="3dp"
+                android:text="10 Oct 2026"
+                android:textColor="@color/steam_text_muted"
+                android:textSize="10sp" />
+
+        </LinearLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginVertical="10dp"
+            android:background="@color/steam_divider" />
+
+        <!-- Texto de la Conclusión Personal -->
+        <TextView
+            android:id="@+id/tvTextoConclusion"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:lineSpacingExtra="3dp"
+            android:text="Texto de la conclusión personal individual sobre el proyecto."
+            android:textColor="@color/steam_text_secondary"
+            android:textSize="13.5sp" />
+
+        <!-- Botones de Acción (Opcional para Autor / Admin) -->
+        <LinearLayout
+            android:id="@+id/layoutAccionesConclusion"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:gravity="end"
+            android:orientation="horizontal">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnEditarConclusion"
+                style="@style/Widget.Material3.Button.TextButton"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:text="Editar"
+                android:textColor="@color/steam_cyan_accent"
+                android:textSize="12sp"
+                app:icon="@drawable/ic_edit_24dp"
+                app:iconSize="14dp"
+                app:iconTint="@color/steam_cyan_accent" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnEliminarConclusion"
+                style="@style/Widget.Material3.Button.TextButton"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:text="Eliminar"
+                android:textColor="@color/steam_red_delete"
+                android:textSize="12sp"
+                app:icon="@drawable/ic_delete_24dp"
+                app:iconSize="14dp"
+                app:iconTint="@color/steam_red_delete" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</com.google.android.material.card.MaterialCardView>

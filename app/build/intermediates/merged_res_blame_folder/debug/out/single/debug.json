@@ -1,0 +1,338 @@
+[
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\drawable_ic_add_24dp.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\drawable\\ic_add_24dp.xml"
+    },
+    {
+        "merged": "com.SOSteamos.androidapp-merged_res-44:/layout_activity_integrantes.xml.flat",
+        "source": "com.SOSteamos.androidapp-main-46:/layout/activity_integrantes.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\layout_activity_introduccion.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\layout\\activity_introduccion.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\drawable_ic_upload_file_24dp.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\drawable\\ic_upload_file_24dp.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\layout_activity_integrantes.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\layout\\activity_integrantes.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\layout_dialog_subir_conclusion.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\layout\\dialog_subir_conclusion.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\drawable_bg_table_header.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\drawable\\bg_table_header.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\drawable_ic_account_circle_24dp.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\drawable\\ic_account_circle_24dp.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\drawable_ic_memory_24dp.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\drawable\\ic_memory_24dp.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\layout_activity_detalle_integrante.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\layout\\activity_detalle_integrante.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\layout_dialog_participacion.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\layout\\dialog_participacion.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\layout_dialog_detalle_portada.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\layout\\dialog_detalle_portada.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\drawable_ic_open_in_browser_24dp.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\drawable\\ic_open_in_browser_24dp.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\layout_activity_register.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\layout\\activity_register.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\mipmap-hdpi_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\mipmap-hdpi\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\drawable_ic_logout_24dp.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\drawable\\ic_logout_24dp.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\mipmap-hdpi_ic_launcher.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\mipmap-hdpi\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\drawable_bg_badge_red.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\drawable\\bg_badge_red.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\drawable_ic_desktop_windows_24dp.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\drawable\\ic_desktop_windows_24dp.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\drawable_ic_assignment_24dp.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\drawable\\ic_assignment_24dp.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\drawable_ic_android_white_24dp.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\drawable\\ic_android_white_24dp.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\drawable_steam_logo.png.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\drawable\\steam_logo.png"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\drawable_ic_delete_24dp.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\drawable\\ic_delete_24dp.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\drawable_ic_layers_24dp.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\drawable\\ic_layers_24dp.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\layout_item_conclusion_personal.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\layout\\item_conclusion_personal.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\drawable_ic_info_24dp.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\drawable\\ic_info_24dp.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\layout_dialog_edit_integrante.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\layout\\dialog_edit_integrante.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\mipmap-xxxhdpi_ic_launcher.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\mipmap-xxxhdpi\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\drawable_ic_verified_24dp.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\drawable\\ic_verified_24dp.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\layout_item_actividad_individual.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\layout\\item_actividad_individual.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\drawable_ic_check_circle_24dp.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\drawable\\ic_check_circle_24dp.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\layout_item_referencia_libro.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\layout\\item_referencia_libro.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\drawable_ic_fact_check_24dp.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\drawable\\ic_fact_check_24dp.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\drawable_ic_content_copy_24dp.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\drawable\\ic_content_copy_24dp.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\drawable_ic_code_terminal_24dp.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\drawable\\ic_code_terminal_24dp.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\layout_item_portada_revisada.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\layout\\item_portada_revisada.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\drawable_ic_arrow_back_24dp.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\drawable\\ic_arrow_back_24dp.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\mipmap-xxhdpi_ic_launcher.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\mipmap-xxhdpi\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\layout_item_conclusion_a_mano.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\layout\\item_conclusion_a_mano.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\drawable_ic_edit_24dp.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\drawable\\ic_edit_24dp.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\layout_activity_conclusiones.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\layout\\activity_conclusiones.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\drawable_bg_splash_gradient.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\drawable\\bg_splash_gradient.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\drawable_logo_uanl.png.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\drawable\\logo_uanl.png"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\drawable_ic_avatar_default.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\drawable\\ic_avatar_default.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\drawable_logo_fime.png.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\drawable\\logo_fime.png"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\drawable_ic_pending_24dp.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\drawable\\ic_pending_24dp.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\layout_activity_login.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\drawable_ic_picture_as_pdf_24dp.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\drawable\\ic_picture_as_pdf_24dp.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\layout_dialog_subir_portada.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\layout\\dialog_subir_portada.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\drawable_ic_camera_24dp.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\drawable\\ic_camera_24dp.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\layout_dialog_detalle_fundamental.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\layout\\dialog_detalle_fundamental.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\layout_activity_splash.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\drawable_bg_table_row_selector.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\drawable\\bg_table_row_selector.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\mipmap-xhdpi_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\mipmap-xhdpi\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\drawable_ic_menu_book_24dp.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\drawable\\ic_menu_book_24dp.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\layout_activity_referencias.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\layout\\activity_referencias.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\layout_activity_proyecto.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\layout\\activity_proyecto.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\drawable_ic_touch_app_24dp.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\drawable\\ic_touch_app_24dp.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\layout_activity_auth_menu.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\layout\\activity_auth_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\drawable_bg_badge_yellow.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\drawable\\bg_badge_yellow.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\layout_dialog_subir_fundamental.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\layout\\dialog_subir_fundamental.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\drawable_bg_badge_green.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\drawable\\bg_badge_green.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\layout_item_integrante_tabla.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\layout\\item_integrante_tabla.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\layout_item_fundamental.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\layout\\item_fundamental.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\drawable_ic_gamepad_24dp.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\drawable\\ic_gamepad_24dp.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\drawable_ic_devices_24dp.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\drawable\\ic_devices_24dp.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\drawable_bg_splash_circle.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\drawable\\bg_splash_circle.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\drawable_ic_people_24dp.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\drawable\\ic_people_24dp.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\layout_item_pdf.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\layout\\item_pdf.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\mipmap-xxxhdpi_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\mipmap-xxxhdpi\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\drawable_ic_refresh_24dp.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\drawable\\ic_refresh_24dp.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\mipmap-xxhdpi_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\mipmap-xxhdpi\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\mipmap-xhdpi_ic_launcher.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\mipmap-xhdpi\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\drawable_bg_auth_card.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\drawable\\bg_auth_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\mipmap-mdpi_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\mipmap-mdpi\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\layout_dialog_subir_conclusion_a_mano.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\layout\\dialog_subir_conclusion_a_mano.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\layout_activity_fundamentales.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\layout\\activity_fundamentales.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\drawable_bg_steam_badge.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\drawable\\bg_steam_badge.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-merged_res-44:\\mipmap-mdpi_ic_launcher.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.2\\com.SOSteamos.androidapp-main-46:\\mipmap-mdpi\\ic_launcher.xml"
+    }
+]

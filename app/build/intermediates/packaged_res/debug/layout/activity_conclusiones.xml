@@ -1,0 +1,753 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/steam_dark_bg"
+    tools:context=".ConclusionesActivity">
+
+    <!-- Barra Superior -->
+    <com.google.android.material.appbar.AppBarLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/steam_appbar"
+        android:elevation="4dp">
+
+        <com.google.android.material.appbar.MaterialToolbar
+            android:id="@+id/toolbarConclusiones"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            android:background="@color/steam_appbar"
+            app:contentInsetStart="16dp"
+            app:navigationIcon="@drawable/ic_arrow_back_24dp"
+            app:navigationIconTint="@color/steam_text_primary"
+            app:title="Conclusiones del Proyecto"
+            app:titleTextColor="@color/steam_text_primary" />
+
+        <!-- Pestañas: 1. Conclusión General | 2. Conclusiones Personales -->
+        <com.google.android.material.tabs.TabLayout
+            android:id="@+id/tabLayoutConclusiones"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:background="@color/steam_dark_bg"
+            app:tabIndicatorColor="@color/steam_cyan_accent"
+            app:tabIndicatorHeight="3dp"
+            app:tabMode="fixed"
+            app:tabSelectedTextColor="@color/steam_cyan_accent"
+            app:tabTextColor="@color/steam_text_secondary">
+
+            <com.google.android.material.tabs.TabItem
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/tab_conclusion_general" />
+
+            <com.google.android.material.tabs.TabItem
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/tab_conclusiones_personales" />
+
+            <com.google.android.material.tabs.TabItem
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/tab_conclusiones_a_mano" />
+
+        </com.google.android.material.tabs.TabLayout>
+
+    </com.google.android.material.appbar.AppBarLayout>
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior">
+
+        <!-- ================================================================= -->
+        <!--  APARTADO 1: CONCLUSIÓN GENERAL DEL PROYECTO                      -->
+        <!-- ================================================================= -->
+        <androidx.core.widget.NestedScrollView
+            android:id="@+id/layoutSeccionGeneral"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:visibility="visible">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="20dp">
+
+                <!-- Banner Conclusión General -->
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="16dp"
+                    app:cardBackgroundColor="@color/steam_navy_canvas"
+                    app:cardCornerRadius="16dp"
+                    app:cardElevation="4dp"
+                    app:strokeColor="@color/steam_card_stroke"
+                    app:strokeWidth="1dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="20dp">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:background="@drawable/bg_steam_badge"
+                                android:paddingHorizontal="10dp"
+                                android:paddingVertical="4dp"
+                                android:text="EVALUACIÓN GLOBAL"
+                                android:textColor="@color/steam_cyan_accent"
+                                android:textSize="11sp"
+                                android:textStyle="bold"
+                                android:letterSpacing="0.08" />
+
+                            <View
+                                android:layout_width="0dp"
+                                android:layout_height="1dp"
+                                android:layout_weight="1" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:background="@drawable/bg_badge_green"
+                                android:paddingHorizontal="8dp"
+                                android:paddingVertical="3dp"
+                                android:text="PROYECTO COMPLETO"
+                                android:textColor="@color/steam_online_green"
+                                android:textSize="10sp"
+                                android:textStyle="bold" />
+
+                        </LinearLayout>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="12dp"
+                            android:text="Conclusión General del Proyecto"
+                            android:textColor="@color/steam_text_primary"
+                            android:textSize="21sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:text="Balance integral de la investigación y desarrollo sobre SteamOS en la materia de Sistemas Operativos."
+                            android:textColor="@color/steam_text_secondary"
+                            android:textSize="14sp" />
+
+                    </LinearLayout>
+
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- Tarjeta 1: Planificación de Procesos y Rendimiento -->
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="14dp"
+                    app:cardBackgroundColor="@color/steam_card_surface"
+                    app:cardCornerRadius="14dp"
+                    app:cardElevation="3dp"
+                    app:strokeColor="@color/steam_card_stroke"
+                    app:strokeWidth="1dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="16dp">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal">
+
+                            <ImageView
+                                android:layout_width="26dp"
+                                android:layout_height="26dp"
+                                android:src="@drawable/ic_memory_24dp"
+                                app:tint="@color/steam_cyan_accent"
+                                android:contentDescription="Procesos" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="10dp"
+                                android:text="1. Gestión de Procesos y Concurrencia"
+                                android:textColor="@color/steam_text_primary"
+                                android:textSize="16sp"
+                                android:textStyle="bold" />
+
+                        </LinearLayout>
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="8dp"
+                            android:text="SteamOS aprovecha al máximo el planificador Completely Fair Scheduler (CFS) de Linux para garantizar que los hilos de renderizado de videojuegos y el compositor Wayland Gamescope tengan la máxima prioridad sin sufrir inanición por procesos en segundo plano. La administración dinámica de hilos multinúcleo en hardware APU demuestra que el kernel Linux es ideal para entornos de tiempo real suave."
+                            android:textColor="@color/steam_text_secondary"
+                            android:textSize="13.5sp"
+                            android:lineSpacingExtra="3dp" />
+
+                    </LinearLayout>
+
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- Tarjeta 2: Sistemas de Archivos e Inmutabilidad -->
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="14dp"
+                    app:cardBackgroundColor="@color/steam_card_surface"
+                    app:cardCornerRadius="14dp"
+                    app:cardElevation="3dp"
+                    app:strokeColor="@color/steam_card_stroke"
+                    app:strokeWidth="1dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="16dp">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal">
+
+                            <ImageView
+                                android:layout_width="26dp"
+                                android:layout_height="26dp"
+                                android:src="@drawable/ic_layers_24dp"
+                                app:tint="@color/steam_cyan_accent"
+                                android:contentDescription="Archivos" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="10dp"
+                                android:text="2. Sistema de Archivos Inmutable y Btrfs"
+                                android:textColor="@color/steam_text_primary"
+                                android:textSize="16sp"
+                                android:textStyle="bold" />
+
+                        </LinearLayout>
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="8dp"
+                            android:text="Uno de los hallazgos más destacados es la implementación de un sistema de archivos de solo lectura mediante particiones duales A/B con Btrfs. Este esquema permite que las actualizaciones del sistema operativo se instalen en segundo plano de manera atómica: si una actualización falla, el gestor de arranque retrocede automáticamente a la partición previa sin interrumpir ni corromper los datos del usuario en /home."
+                            android:textColor="@color/steam_text_secondary"
+                            android:textSize="13.5sp"
+                            android:lineSpacingExtra="3dp" />
+
+                    </LinearLayout>
+
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- Tarjeta 3: Compatibilidad y Capa Proton -->
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="14dp"
+                    app:cardBackgroundColor="@color/steam_card_surface"
+                    app:cardCornerRadius="14dp"
+                    app:cardElevation="3dp"
+                    app:strokeColor="@color/steam_card_stroke"
+                    app:strokeWidth="1dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="16dp">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal">
+
+                            <ImageView
+                                android:layout_width="26dp"
+                                android:layout_height="26dp"
+                                android:src="@drawable/ic_gamepad_24dp"
+                                app:tint="@color/steam_cyan_accent"
+                                android:contentDescription="Proton" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="10dp"
+                                android:text="3. Capa de Compatibilidad Proton y Vulkan"
+                                android:textColor="@color/steam_text_primary"
+                                android:textSize="16sp"
+                                android:textStyle="bold" />
+
+                        </LinearLayout>
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="8dp"
+                            android:text="Proton demuestra que la portabilidad entre plataformas operativas no requiere emulación tradicional lenta. Al traducir las llamadas a la API Win32 y compilar DirectX a código nativo Vulkan mediante DXVK y VKD3D en tiempo de ejecución, SteamOS elimina la dependencia obligatoria de Windows manteniendo tasas de cuadros por segundo competitivas y soporte para miles de títulos."
+                            android:textColor="@color/steam_text_secondary"
+                            android:textSize="13.5sp"
+                            android:lineSpacingExtra="3dp" />
+
+                    </LinearLayout>
+
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- Tarjeta 4: Seguridad y Sandbox -->
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="14dp"
+                    app:cardBackgroundColor="@color/steam_card_surface"
+                    app:cardCornerRadius="14dp"
+                    app:cardElevation="3dp"
+                    app:strokeColor="@color/steam_card_stroke"
+                    app:strokeWidth="1dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="16dp">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal">
+
+                            <ImageView
+                                android:layout_width="26dp"
+                                android:layout_height="26dp"
+                                android:src="@drawable/ic_verified_24dp"
+                                app:tint="@color/steam_online_green"
+                                android:contentDescription="Seguridad" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="10dp"
+                                android:text="4. Confinamiento, Seguridad y Sandbox"
+                                android:textColor="@color/steam_text_primary"
+                                android:textSize="16sp"
+                                android:textStyle="bold" />
+
+                        </LinearLayout>
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="8dp"
+                            android:text="A través de contenedores Flatpak, namespaces del kernel y grupos de control (cgroups), las aplicaciones de terceros en modo escritorio se ejecutan de manera aislada sin privilegios de superusuario. Esto garantiza que la consola no sea vulnerable a modificaciones maliciosas ni alteraciones de bibliotecas compartidas del sistema."
+                            android:textColor="@color/steam_text_secondary"
+                            android:textSize="13.5sp"
+                            android:lineSpacingExtra="3dp" />
+
+                    </LinearLayout>
+
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- Tarjeta 5: Síntesis Final de Ingeniería -->
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="24dp"
+                    app:cardBackgroundColor="@color/steam_navy_canvas"
+                    app:cardCornerRadius="14dp"
+                    app:cardElevation="3dp"
+                    app:strokeColor="@color/steam_card_stroke"
+                    app:strokeWidth="1dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="18dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Síntesis Final"
+                            android:textColor="@color/steam_cyan_accent"
+                            android:textSize="16sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="8dp"
+                            android:text="En conclusión, SteamOS demuestra cómo los conceptos teóricos abordados a lo largo del curso de Sistemas Operativos —administración de memoria, llamadas al sistema, concurrencia, protección de archivos e interfaces gráficas— convergen en un sistema operativo real, comercial y altamente exitoso. Este proyecto consolidó nuestra comprensión de que la ingeniería de sistemas operativos modernos depende de la modularidad, la seguridad inmutable y el código abierto."
+                            android:textColor="@color/steam_text_primary"
+                            android:textSize="14sp"
+                            android:lineSpacingExtra="3dp" />
+
+                    </LinearLayout>
+
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- Botón de acceso a Referencias Bibliográficas -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/cardIrAReferencias"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="24dp"
+                    android:clickable="true"
+                    android:focusable="true"
+                    app:cardBackgroundColor="@color/steam_card_surface"
+                    app:cardCornerRadius="14dp"
+                    app:cardElevation="3dp"
+                    app:strokeColor="@color/steam_cyan_accent"
+                    app:strokeWidth="1dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="16dp">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal">
+
+                            <ImageView
+                                android:layout_width="28dp"
+                                android:layout_height="28dp"
+                                android:src="@drawable/ic_menu_book_24dp"
+                                app:tint="@color/steam_cyan_accent"
+                                android:contentDescription="Libros de Texto" />
+
+                            <TextView
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="10dp"
+                                android:layout_weight="1"
+                                android:text="Referencias Bibliográficas"
+                                android:textColor="@color/steam_text_primary"
+                                android:textSize="15sp"
+                                android:textStyle="bold" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:background="@drawable/bg_steam_badge"
+                                android:paddingHorizontal="8dp"
+                                android:paddingVertical="3dp"
+                                android:text="BIBLIOGRAFÍA"
+                                android:textColor="@color/steam_online_green"
+                                android:textSize="10sp"
+                                android:textStyle="bold" />
+
+                        </LinearLayout>
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="6dp"
+                            android:text="Consulta las fuentes académicas y libros de texto oficiales en formato APA utilizados para la creación del proyecto y la aplicación."
+                            android:textColor="@color/steam_text_secondary"
+                            android:textSize="12.5sp" />
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btnIrAReferencias"
+                            android:layout_width="match_parent"
+                            android:layout_height="46dp"
+                            android:layout_marginTop="12dp"
+                            android:text="Ver Referencias Bibliográficas  ▷"
+                            android:textColor="@color/steam_text_primary"
+                            android:textSize="13sp"
+                            android:textStyle="bold"
+                            app:backgroundTint="@color/steam_action_blue"
+                            app:cornerRadius="10dp"
+                            app:icon="@drawable/ic_menu_book_24dp"
+                            app:iconGravity="textStart"
+                            app:iconTint="@color/steam_text_primary" />
+
+                    </LinearLayout>
+
+                </com.google.android.material.card.MaterialCardView>
+
+            </LinearLayout>
+
+        </androidx.core.widget.NestedScrollView>
+
+        <!-- ================================================================= -->
+        <!--  APARTADO 2: CONCLUSIONES PERSONALES INDIVIDUALES                 -->
+        <!-- ================================================================= -->
+        <LinearLayout
+            android:id="@+id/layoutSeccionPersonales"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:visibility="gone">
+
+            <!-- Banner Informativo -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                app:cardBackgroundColor="@color/steam_card_surface"
+                app:cardCornerRadius="12dp"
+                app:cardElevation="2dp"
+                app:strokeColor="@color/steam_card_stroke"
+                app:strokeWidth="1dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="14dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Conclusiones Personales del Equipo"
+                        android:textColor="@color/steam_text_primary"
+                        android:textSize="16sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:text="Cada integrante de la brigada y alumno puede cargar y registrar su conclusión individual sobre el proyecto."
+                        android:textColor="@color/steam_text_secondary"
+                        android:textSize="13sp" />
+
+                </LinearLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Botón Cargar mi Conclusión Personal -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnSubirConclusion"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginBottom="12dp"
+                android:text="@string/btn_cargar_conclusion"
+                android:textColor="@color/steam_text_primary"
+                android:textSize="14sp"
+                app:backgroundTint="@color/steam_action_blue"
+                app:cornerRadius="10dp"
+                app:icon="@drawable/ic_edit_24dp"
+                app:iconGravity="textStart"
+                app:iconTint="@color/steam_text_primary" />
+
+            <!-- Indicador de Carga -->
+            <ProgressBar
+                android:id="@+id/progressBarConclusiones"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:visibility="gone" />
+
+            <!-- Lista de Conclusiones Personales -->
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rvConclusionesPersonales"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:clipToPadding="false"
+                android:paddingBottom="20dp" />
+
+            <!-- Estado Vacío -->
+            <LinearLayout
+                android:id="@+id/layoutEmptyStateConclusiones"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <ImageView
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:src="@drawable/ic_pending_24dp"
+                    app:tint="@color/steam_cyan_accent"
+                    android:contentDescription="Sin conclusiones" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:text="No hay conclusiones registradas"
+                    android:textColor="@color/steam_text_primary"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:text="Sé el primero en compartir tu conclusión con el botón superior."
+                    android:textColor="@color/steam_text_secondary"
+                    android:textSize="13sp" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!-- ================================================================= -->
+        <!--  APARTADO 3: CONCLUSIONES A MANO (1 DOCUMENTO POR USUARIO)       -->
+        <!-- ================================================================= -->
+        <LinearLayout
+            android:id="@+id/layoutSeccionAMano"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:visibility="gone">
+
+            <!-- Banner Informativo -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                app:cardBackgroundColor="@color/steam_card_surface"
+                app:cardCornerRadius="12dp"
+                app:cardElevation="2dp"
+                app:strokeColor="@color/steam_card_stroke"
+                app:strokeWidth="1dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="14dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Conclusiones a Mano (Digitalizadas)"
+                            android:textColor="@color/steam_text_primary"
+                            android:textSize="16sp"
+                            android:textStyle="bold" />
+
+                        <View
+                            android:layout_width="0dp"
+                            android:layout_height="1dp"
+                            android:layout_weight="1" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:background="@drawable/bg_steam_badge"
+                            android:paddingHorizontal="8dp"
+                            android:paddingVertical="3dp"
+                            android:text="DOCUMENTO DIGITAL"
+                            android:textColor="@color/steam_cyan_accent"
+                            android:textSize="10sp"
+                            android:textStyle="bold" />
+
+                    </LinearLayout>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:text="Carga y consulta documentos digitalizados (PDF o imagen escaneada) con la conclusión manuscrita del proyecto."
+                        android:textColor="@color/steam_text_secondary"
+                        android:textSize="13sp" />
+
+                </LinearLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Botón Cargar mi Conclusión a Mano -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnSubirConclusionMano"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginBottom="12dp"
+                android:text="@string/btn_cargar_conclusion_a_mano"
+                android:textColor="@color/steam_text_primary"
+                android:textSize="14sp"
+                app:backgroundTint="@color/steam_action_blue"
+                app:cornerRadius="10dp"
+                app:icon="@drawable/ic_upload_file_24dp"
+                app:iconGravity="textStart"
+                app:iconTint="@color/steam_text_primary" />
+
+            <!-- Indicador de Carga -->
+            <ProgressBar
+                android:id="@+id/progressBarConclusionesMano"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:visibility="gone" />
+
+            <!-- Lista de Conclusiones a Mano -->
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rvConclusionesAMano"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:clipToPadding="false"
+                android:paddingBottom="20dp" />
+
+            <!-- Estado Vacío -->
+            <LinearLayout
+                android:id="@+id/layoutEmptyStateConclusionesMano"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <ImageView
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:src="@drawable/ic_pending_24dp"
+                    app:tint="@color/steam_cyan_accent"
+                    android:contentDescription="Sin conclusiones a mano" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:text="No hay conclusiones a mano registradas"
+                    android:textColor="@color/steam_text_primary"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:text="Sube tu documento escaneado de conclusión a mano con el botón superior."
+                    android:textColor="@color/steam_text_secondary"
+                    android:textSize="13sp" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </FrameLayout>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

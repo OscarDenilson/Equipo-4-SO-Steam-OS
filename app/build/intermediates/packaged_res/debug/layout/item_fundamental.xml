@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="14dp"
+    android:clickable="true"
+    android:focusable="true"
+    android:foreground="?attr/selectableItemBackground"
+    app:cardBackgroundColor="@color/steam_card_surface"
+    app:cardCornerRadius="14dp"
+    app:cardElevation="2dp"
+    app:strokeColor="@color/steam_card_stroke"
+    app:strokeWidth="1dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="18dp">
+
+        <!-- Fila Superior: Número y Ponderación -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/tvNumeroFundamental"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_steam_badge"
+                android:paddingHorizontal="8dp"
+                android:paddingVertical="3dp"
+                android:textColor="@color/steam_cyan_accent"
+                android:textSize="11sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.06" />
+
+            <View
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:layout_weight="1" />
+
+            <TextView
+                android:id="@+id/tvPonderacion"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_steam_badge"
+                android:paddingHorizontal="8dp"
+                android:paddingVertical="3dp"
+                android:textColor="@color/steam_online_green"
+                android:textSize="11sp"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+        <!-- Título -->
+        <TextView
+            android:id="@+id/tvTituloFundamental"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:textColor="@color/steam_text_primary"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <!-- Descripción -->
+        <TextView
+            android:id="@+id/tvDescripcionFundamental"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:lineSpacingExtra="3dp"
+            android:textColor="@color/steam_text_secondary"
+            android:textSize="13sp" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginVertical="12dp"
+            android:background="@color/steam_card_stroke" />
+
+        <!-- Fecha y Estado -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:layout_width="16dp"
+                android:layout_height="16dp"
+                android:src="@drawable/ic_assignment_24dp"
+                app:tint="@color/steam_text_muted"
+                android:contentDescription="Fecha" />
+
+            <TextView
+                android:id="@+id/tvFechaEntrega"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="6dp"
+                android:layout_weight="1"
+                android:textColor="@color/steam_text_muted"
+                android:textSize="12sp" />
+
+            <TextView
+                android:id="@+id/tvEstadoFundamental"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/steam_cyan_accent"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:visibility="gone" />
+
+        </LinearLayout>
+
+        <!-- Fila de Acciones y Archivo PDF -->
+        <LinearLayout
+            android:id="@+id/layoutPdfAcciones"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <!-- Botón Ver Detalle (Para todos los usuarios) -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnVerDetalleFundamental"
+                style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                android:layout_width="wrap_content"
+                android:layout_height="38dp"
+                android:paddingHorizontal="10dp"
+                android:text="@string/btn_ver_detalle"
+                android:textColor="@color/steam_cyan_accent"
+                android:textSize="11sp"
+                app:icon="@drawable/ic_assignment_24dp"
+                app:iconSize="14dp"
+                app:iconTint="@color/steam_cyan_accent"
+                app:strokeColor="@color/steam_cyan_accent" />
+
+            <!-- Botón Ver PDF (si tiene archivo adjunto) -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnVerPdfFundamental"
+                style="@style/Widget.MaterialComponents.Button.TextButton"
+                android:layout_width="wrap_content"
+                android:layout_height="38dp"
+                android:layout_marginStart="4dp"
+                android:paddingHorizontal="8dp"
+                android:text="Abrir PDF"
+                android:textColor="@color/steam_online_green"
+                android:textSize="11sp"
+                app:icon="@drawable/ic_picture_as_pdf_24dp"
+                app:iconSize="14dp"
+                app:iconTint="@color/steam_online_green"
+                android:visibility="gone" />
+
+            <TextView
+                android:id="@+id/tvPdfNameFundamental"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="4dp"
+                android:layout_weight="1"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:textColor="@color/steam_text_muted"
+                android:textSize="11sp"
+                android:visibility="gone" />
+
+            <View
+                android:id="@+id/spacerPdf"
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:layout_weight="1" />
+
+            <!-- Botón Editar Fundamental (Solo Admin) -->
+            <ImageButton
+                android:id="@+id/btnEditarFundamental"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:layout_marginEnd="2dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="Editar Fundamental"
+                android:src="@drawable/ic_edit_24dp"
+                app:tint="@color/steam_cyan_accent"
+                android:visibility="gone" />
+
+            <!-- Botón Subir/Adjuntar PDF (Solo Admin) -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnSubirPdfFundamental"
+                style="@style/Widget.MaterialComponents.Button.TextButton"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:paddingHorizontal="8dp"
+                android:text="Adjuntar PDF"
+                android:textColor="@color/steam_action_blue"
+                android:textSize="11sp"
+                app:icon="@drawable/ic_upload_file_24dp"
+                app:iconSize="14dp"
+                app:iconTint="@color/steam_action_blue"
+                android:visibility="gone" />
+
+            <!-- Botón Eliminar Fundamental (Solo Admin) -->
+            <ImageButton
+                android:id="@+id/btnEliminarFundamental"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="@string/btn_eliminar"
+                android:src="@drawable/ic_delete_24dp"
+                app:tint="@color/steam_red_delete"
+                android:visibility="gone" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</com.google.android.material.card.MaterialCardView>

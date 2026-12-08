@@ -1,0 +1,64 @@
+plugins {
+    id("com.android.application")
+    id("com.google.gms.google-services")
+}
+
+android {
+    namespace 'com.SOSteamos.androidapp'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.SOSteamos.androidapp"
+        minSdk 24
+        targetSdk 34
+        versionCode 6
+        versionName "1.3.0"
+
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+
+    buildFeatures {
+        // Habilitamos ViewBinding para acceder a las vistas de forma segura y tipada en Java
+        viewBinding true
+    }
+}
+
+dependencies {
+    // Librerías base de AndroidX y compatibilidad
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+    implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
+    implementation 'androidx.core:core:1.12.0'
+    implementation 'androidx.datastore:datastore-preferences:1.1.1'
+    implementation 'androidx.activity:activity:1.8.2'
+
+    // Material Design 3 y componentes visuales modernos
+    implementation 'com.google.android.material:material:1.11.0'
+
+    // Firebase BOM – gestiona automáticamente las versiones de todos los SDKs de Firebase
+    implementation platform('com.google.firebase:firebase-bom:33.5.1')
+    implementation 'com.google.firebase:firebase-analytics'
+    implementation 'com.google.firebase:firebase-auth'
+    implementation 'com.google.firebase:firebase-firestore'
+    implementation 'com.google.firebase:firebase-storage'
+
+    // Glide – carga de imágenes desde URL
+    implementation 'com.github.bumptech.glide:glide:4.16.0'
+    annotationProcessor 'com.github.bumptech.glide:compiler:4.16.0'
+
+    // Dependencias para pruebas unitarias e instrumentadas
+    testImplementation 'junit:junit:4.13.2'
+    androidTestImplementation 'androidx.test.ext:junit:1.1.5'
+    androidTestImplementation 'androidx.test.espresso:espresso-core:3.5.1'
+}

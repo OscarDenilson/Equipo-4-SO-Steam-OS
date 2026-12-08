@@ -1,0 +1,271 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/steam_card_surface">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- Encabezado con Icono y Badge -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:src="@drawable/ic_verified_24dp"
+                app:tint="@color/steam_online_green"
+                android:contentDescription="Verificada" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/bg_badge_green"
+                    android:paddingHorizontal="8dp"
+                    android:paddingVertical="3dp"
+                    android:text="@string/badge_aprobada"
+                    android:textColor="@color/steam_online_green"
+                    android:textSize="10sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:text="@string/dialog_detalle_portada_title"
+                    android:textColor="@color/steam_text_primary"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginVertical="16dp"
+            android:background="@color/steam_divider" />
+
+        <!-- Previsualización Visual de la Portada -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/cardDetallePortadaPreview"
+            android:layout_width="match_parent"
+            android:layout_height="220dp"
+            android:layout_marginBottom="14dp"
+            android:visibility="gone"
+            app:cardCornerRadius="10dp"
+            app:cardElevation="2dp"
+            app:strokeColor="@color/steam_card_stroke"
+            app:strokeWidth="1dp">
+
+            <ImageView
+                android:id="@+id/ivDetallePortadaPreview"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="centerCrop"
+                android:contentDescription="Previsualización de portada" />
+
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Título de la Portada -->
+        <TextView
+            android:id="@+id/tvDetalleTituloPortada"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Portada Oficial - Sistemas Operativos SteamOS"
+            android:textColor="@color/steam_text_primary"
+            android:textSize="17sp"
+            android:textStyle="bold" />
+
+        <!-- Actividad Asociada -->
+        <TextView
+            android:id="@+id/tvDetalleActividadPortada"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="Actividad: Fundamental 1"
+            android:textColor="@color/steam_cyan_accent"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <!-- Sección de Metadatos de Revisión -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/label_datos_revision"
+            android:textColor="@color/steam_cyan_accent"
+            android:textSize="11sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.08" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/bg_table_row_selector"
+            android:orientation="vertical"
+            android:padding="12dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Fecha de Revisión:"
+                    android:textColor="@color/steam_text_muted"
+                    android:textSize="13sp" />
+
+                <TextView
+                    android:id="@+id/tvDetalleFechaRevision"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="28 de Agosto, 2026"
+                    android:textColor="@color/steam_text_primary"
+                    android:textSize="13sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Docente Revisor:"
+                    android:textColor="@color/steam_text_muted"
+                    android:textSize="13sp" />
+
+                <TextView
+                    android:id="@+id/tvDetalleRevisor"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Docente Titular"
+                    android:textColor="@color/steam_text_primary"
+                    android:textSize="13sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Calificación / Estatus:"
+                    android:textColor="@color/steam_text_muted"
+                    android:textSize="13sp" />
+
+                <TextView
+                    android:id="@+id/tvDetalleCalificacion"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="100 / 100"
+                    android:textColor="@color/steam_online_green"
+                    android:textSize="13sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!-- Observaciones -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:text="OBSERVACIONES"
+            android:textColor="@color/steam_cyan_accent"
+            android:textSize="11sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.08" />
+
+        <TextView
+            android:id="@+id/tvDetalleObservaciones"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:lineSpacingExtra="3dp"
+            android:text="Carátula institucional aprobada con rúbrica firmada y datos de integrantes completos."
+            android:textColor="@color/steam_text_secondary"
+            android:textSize="13sp" />
+
+        <!-- Estado del Documento PDF -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:text="@string/label_estado_documento"
+            android:textColor="@color/steam_cyan_accent"
+            android:textSize="11sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.08" />
+
+        <TextView
+            android:id="@+id/tvDetalleEstadoPdfPortada"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:lineSpacingExtra="2dp"
+            android:text="@string/msg_pdf_cargado"
+            android:textColor="@color/steam_online_green"
+            android:textSize="13sp" />
+
+        <!-- Botón Abrir Archivo / PDF -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnDetalleAbrirPdfPortada"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="14dp"
+            android:text="Visualizar Portada Cargada"
+            android:textColor="@color/steam_text_primary"
+            app:backgroundTint="@color/steam_action_blue"
+            app:cornerRadius="10dp"
+            app:icon="@drawable/ic_verified_24dp"
+            app:iconGravity="textStart"
+            app:iconTint="@color/steam_text_primary" />
+
+        <!-- Botón Cerrar -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnDetalleCerrarPortada"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="46dp"
+            android:layout_marginTop="8dp"
+            android:text="@string/btn_cerrar"
+            android:textColor="@color/steam_text_secondary"
+            app:cornerRadius="10dp"
+            app:strokeColor="@color/steam_card_stroke"
+            app:strokeWidth="1dp" />
+
+    </LinearLayout>
+
+</ScrollView>

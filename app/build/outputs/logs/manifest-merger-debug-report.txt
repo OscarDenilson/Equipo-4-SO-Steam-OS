@@ -1,0 +1,928 @@
+-- Merging decision tree log ---
+manifest
+ADDED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml:2:1-100:12
+INJECTED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml:2:1-100:12
+INJECTED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml:2:1-100:12
+INJECTED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml:2:1-100:12
+MERGED from [androidx.databinding:viewbinding:8.2.2] C:\Users\oscar\.gradle\caches\transforms-3\128fdb465a4c8dfbe8135ef4b3ad1acd\transformed\viewbinding-8.2.2\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.material:material:1.11.0] C:\Users\oscar\.gradle\caches\transforms-3\9d52776323dcb1c100aaa27e48ea9a37\transformed\material-1.11.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\oscar\.gradle\caches\transforms-3\42a381554f5ee00ae34b1431060405fd\transformed\constraintlayout-2.1.4\AndroidManifest.xml:2:1-11:12
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\oscar\.gradle\caches\transforms-3\20c0ae8f9246696beda936073ca8410d\transformed\appcompat-resources-1.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.appcompat:appcompat:1.6.1] C:\Users\oscar\.gradle\caches\transforms-3\560667286996a686563c86b8b2bd51d7\transformed\appcompat-1.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [com.github.bumptech.glide:glide:4.16.0] C:\Users\oscar\.gradle\caches\transforms-3\16b7b59e4d42fede5d875321d908c18a\transformed\glide-4.16.0\AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\oscar\.gradle\caches\transforms-3\a3b4cfc7a5521afcf48950e93ebcb339\transformed\firebase-auth-23.1.0\AndroidManifest.xml:17:1-75:12
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\oscar\.gradle\caches\transforms-3\22ff44be506d0bd9195873319eae45ae\transformed\viewpager2-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [com.google.firebase:firebase-firestore:25.1.1] C:\Users\oscar\.gradle\caches\transforms-3\c41a8e5025fc41e913d5b3e2f4eaf0a0\transformed\firebase-firestore-25.1.1\AndroidManifest.xml:2:1-26:12
+MERGED from [com.google.firebase:firebase-analytics:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\9a9a2c54c08b5d8a0fe9b6e0e5159cdf\transformed\firebase-analytics-22.1.2\AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.android.gms:play-services-measurement:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\b05958309c7fb221798a5504c0421e44\transformed\play-services-measurement-22.1.2\AndroidManifest.xml:17:1-46:12
+MERGED from [com.google.android.gms:play-services-measurement-api:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\124feb3b61e8f8e2fd2d26514ed74d85\transformed\play-services-measurement-api-22.1.2\AndroidManifest.xml:17:1-43:12
+MERGED from [com.google.android.gms:play-services-measurement-sdk:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\da19b0bc6326351559c9d654aac953c6\transformed\play-services-measurement-sdk-22.1.2\AndroidManifest.xml:17:1-25:12
+MERGED from [androidx.credentials:credentials:1.2.0-rc01] C:\Users\oscar\.gradle\caches\transforms-3\05d080d8a9962e72094497efa6534a75\transformed\credentials-1.2.0-rc01\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\oscar\.gradle\caches\transforms-3\7fedbd2caa2b7249cb1fbb7d703d91d3\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:17:1-44:12
+MERGED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\oscar\.gradle\caches\transforms-3\fe8db4c0b0071c6c60720782e3badfcb\transformed\play-services-auth-20.7.0\AndroidManifest.xml:17:1-40:12
+MERGED from [com.google.android.gms:play-services-auth-api-phone:18.0.2] C:\Users\oscar\.gradle\caches\transforms-3\025f2ce15cfdff28f5be8eb408761117\transformed\play-services-auth-api-phone-18.0.2\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.firebase:firebase-storage:21.0.1] C:\Users\oscar\.gradle\caches\transforms-3\d687fcd3332a08e953796974656aa642\transformed\firebase-storage-21.0.1\AndroidManifest.xml:15:1-39:12
+MERGED from [com.google.android.recaptcha:recaptcha:18.5.1] C:\Users\oscar\.gradle\caches\transforms-3\a8ca9418e9304c2b4c8757b2a0285a3e\transformed\recaptcha-18.5.1\AndroidManifest.xml:2:1-11:12
+MERGED from [com.google.android.play:integrity:1.3.0] C:\Users\oscar\.gradle\caches\transforms-3\21fda76c155eb4264e8db21a0e9b7f97\transformed\integrity-1.3.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] C:\Users\oscar\.gradle\caches\transforms-3\20855f5588641931ca852a59ae0c0c0d\transformed\firebase-auth-interop-20.0.0\AndroidManifest.xml:2:1-10:12
+MERGED from [com.google.firebase:firebase-appcheck:18.0.0] C:\Users\oscar\.gradle\caches\transforms-3\cffb289529d4f62748c61250c03720bd\transformed\firebase-appcheck-18.0.0\AndroidManifest.xml:15:1-34:12
+MERGED from [com.google.firebase:firebase-installations:18.0.0] C:\Users\oscar\.gradle\caches\transforms-3\3134768fa07a690fce8a5ba09eb6d831\transformed\firebase-installations-18.0.0\AndroidManifest.xml:2:1-24:12
+MERGED from [com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\oscar\.gradle\caches\transforms-3\aa784b87dba5146b229a153d2e318299\transformed\firebase-common-ktx-21.0.0\AndroidManifest.xml:2:1-18:12
+MERGED from [com.google.firebase:firebase-common:21.0.0] C:\Users\oscar\.gradle\caches\transforms-3\4a06dc59b16f8bd03fb376126ed679e0\transformed\firebase-common-21.0.0\AndroidManifest.xml:15:1-41:12
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.1.0] C:\Users\oscar\.gradle\caches\transforms-3\6c600bc10f7050be5ff0c590a6fabd6c\transformed\firebase-appcheck-interop-17.1.0\AndroidManifest.xml:15:1-23:12
+MERGED from [com.google.android.gms:play-services-measurement-impl:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\2f192f0b94909914cfd087be6e1a2675\transformed\play-services-measurement-impl-22.1.2\AndroidManifest.xml:17:1-32:12
+MERGED from [com.google.android.gms:play-services-fido:20.1.0] C:\Users\oscar\.gradle\caches\transforms-3\5d5951c3f5afbe70d6193d571b8506ac\transformed\play-services-fido-20.1.0\AndroidManifest.xml:2:1-10:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\oscar\.gradle\caches\transforms-3\0a48bb89e6fb67d9099b30ead4b221bd\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.android.gms:play-services-stats:17.0.2] C:\Users\oscar\.gradle\caches\transforms-3\a174602ea9028d8d98230893cff977a6\transformed\play-services-stats-17.0.2\AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\oscar\.gradle\caches\transforms-3\ec54db57a20774cf0349aac9e945fd98\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\oscar\.gradle\caches\transforms-3\4a239d0defde9a47ec109d436fe4f851\transformed\loader-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] C:\Users\oscar\.gradle\caches\transforms-3\898554746fb9115a0e97253af518a69c\transformed\emoji2-views-helper-1.2.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\oscar\.gradle\caches\transforms-3\a9285a9f62b7e6867c3cd91cb9659102\transformed\emoji2-1.2.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\oscar\.gradle\caches\transforms-3\0541a2a97695691cd36397213b9ef313\transformed\savedstate-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.1] C:\Users\oscar\.gradle\caches\transforms-3\8361c9b3211393fef97381c325bbf8ca\transformed\lifecycle-livedata-2.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\oscar\.gradle\caches\transforms-3\25812f119905a53ad1b78132c795ad80\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.1] C:\Users\oscar\.gradle\caches\transforms-3\291dfdb84d06227940901ab029511226\transformed\lifecycle-livedata-core-2.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.1] C:\Users\oscar\.gradle\caches\transforms-3\217b401e3c942e6bb0085712530e409d\transformed\lifecycle-viewmodel-2.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.1] C:\Users\oscar\.gradle\caches\transforms-3\58c85d7d3c4b6d76dd488af59d857b2a\transformed\lifecycle-runtime-2.6.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.1] C:\Users\oscar\.gradle\caches\transforms-3\d4293090b17c8b7aa2384650fa1ae11d\transformed\lifecycle-viewmodel-savedstate-2.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.privacysandbox.ads:ads-adservices-java:1.0.0-beta05] C:\Users\oscar\.gradle\caches\transforms-3\8999d5dda701f577434058ba731ca416\transformed\ads-adservices-java-1.0.0-beta05\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] C:\Users\oscar\.gradle\caches\transforms-3\d9f73a444cae873fbd0eb4e38777fe96\transformed\ads-adservices-1.0.0-beta05\AndroidManifest.xml:17:1-28:12
+MERGED from [com.google.firebase:firebase-database-collection:18.0.1] C:\Users\oscar\.gradle\caches\transforms-3\9b7ee3b944de8df72b455160afd347ab\transformed\firebase-database-collection-18.0.1\AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.android.gms:play-services-auth-base:18.0.4] C:\Users\oscar\.gradle\caches\transforms-3\a05fa2c94b13e4da60a200e0e1ce4284\transformed\play-services-auth-base-18.0.4\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\oscar\.gradle\caches\transforms-3\26539de5f516dca10cc12669e61639cd\transformed\play-services-base-18.5.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.firebase:firebase-installations-interop:17.1.1] C:\Users\oscar\.gradle\caches\transforms-3\f77517378cba105874f5bdd39375ef10\transformed\firebase-installations-interop-17.1.1\AndroidManifest.xml:15:1-19:12
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\oscar\.gradle\caches\transforms-3\760d050d2a602ea4a2d79d2b58e0eedd\transformed\play-services-tasks-18.2.0\AndroidManifest.xml:2:1-5:12
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] C:\Users\oscar\.gradle\caches\transforms-3\e9bccb9e92e9056dbca6a6166de9df3d\transformed\play-services-ads-identifier-18.0.0\AndroidManifest.xml:17:1-27:12
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\0923c30159819950e27afe67bfe8adcb\transformed\play-services-measurement-sdk-api-22.1.2\AndroidManifest.xml:17:1-30:12
+MERGED from [com.google.android.gms:play-services-measurement-base:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\d1a78c9ed50981f5bcf03c4c86461415\transformed\play-services-measurement-base-22.1.2\AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.firebase:firebase-measurement-connector:19.0.0] C:\Users\oscar\.gradle\caches\transforms-3\c92739ecf8ce29521df1da3efd0e5f71\transformed\firebase-measurement-connector-19.0.0\AndroidManifest.xml:17:1-25:12
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\oscar\.gradle\caches\transforms-3\f98422aac135ffb0147846d518093662\transformed\play-services-basement-18.4.0\AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.fragment:fragment:1.3.6] C:\Users\oscar\.gradle\caches\transforms-3\30c1bc30e1c470dddf03e6bfa103dd30\transformed\fragment-1.3.6\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.activity:activity:1.8.2] C:\Users\oscar\.gradle\caches\transforms-3\3c18840725a77258e82d6896f3f0f922\transformed\activity-1.8.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-ktx:1.12.0] C:\Users\oscar\.gradle\caches\transforms-3\1f70acc0f3f4e7cdb2470ae4ae11af73\transformed\core-ktx-1.12.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\oscar\.gradle\caches\transforms-3\dce14cd98f33ed82f4a644a3d7250039\transformed\drawerlayout-1.1.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\oscar\.gradle\caches\transforms-3\c5a0cf7cada29ed61bbe3b1fdbc48a4c\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.transition:transition:1.2.0] C:\Users\oscar\.gradle\caches\transforms-3\ced5b4b4ad72487e9cfbbee04d5efd4d\transformed\transition-1.2.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\oscar\.gradle\caches\transforms-3\cf7ac52900a9abb602f32385972a70da\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\oscar\.gradle\caches\transforms-3\b27c736b25fe8104d7b3826f5c2ffeac\transformed\vectordrawable-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.browser:browser:1.4.0] C:\Users\oscar\.gradle\caches\transforms-3\d56cd13132dc9045216614b9101a4877\transformed\browser-1.4.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\oscar\.gradle\caches\transforms-3\57696f5a9937fdfebc2e1e08068e27c1\transformed\viewpager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\oscar\.gradle\caches\transforms-3\2629590b8393d58afa1fca0bb1127eed\transformed\recyclerview-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\oscar\.gradle\caches\transforms-3\74156f235b5177925517a64440322f4d\transformed\customview-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core:1.12.0] C:\Users\oscar\.gradle\caches\transforms-3\9bcbeb43b6897b109dbbd65ec6d4b6f4\transformed\core-1.12.0\AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\oscar\.gradle\caches\transforms-3\e4730e8eac8b00ca278c89c225476fe9\transformed\cursoradapter-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\oscar\.gradle\caches\transforms-3\d710ec95acf30f0b49fcf48d4ae57e38\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\oscar\.gradle\caches\transforms-3\40341d6a25570b090d6299551a17f140\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\oscar\.gradle\caches\transforms-3\148beae52568cee0d1c73577812ebf6a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\oscar\.gradle\caches\transforms-3\104345d9ad88faa422b9536bf50f6847\transformed\startup-runtime-1.1.1\AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\oscar\.gradle\caches\transforms-3\f7030f959d4187f140025cdbf31ab4b4\transformed\tracing-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\oscar\.gradle\caches\transforms-3\676ba1633ae677c3ded10d3e55dcab71\transformed\cardview-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [com.github.bumptech.glide:gifdecoder:4.16.0] C:\Users\oscar\.gradle\caches\transforms-3\8a2fdd61dd4a5a5c7cc761e183362944\transformed\gifdecoder-4.16.0\AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.exifinterface:exifinterface:1.3.6] C:\Users\oscar\.gradle\caches\transforms-3\6e9c3fa6681884e045cd115c3ca70708\transformed\exifinterface-1.3.6\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\oscar\.gradle\caches\transforms-3\e82f1c0cf141e19db8706b59c8f7a8ab\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.firebase:firebase-components:18.0.0] C:\Users\oscar\.gradle\caches\transforms-3\98ac5f670b44d460ccb87166c21b2dbb\transformed\firebase-components-18.0.0\AndroidManifest.xml:15:1-20:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\oscar\.gradle\caches\transforms-3\b34f9a62de7c47fc8290c4e701358c93\transformed\core-runtime-2.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\oscar\.gradle\caches\transforms-3\12672e662fae22892a8010f7d7df5049\transformed\documentfile-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] C:\Users\oscar\.gradle\caches\transforms-3\5060dd44744c3f073410818b70f24d45\transformed\print-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] C:\Users\oscar\.gradle\caches\transforms-3\64dab0e1d6f9b6735522ac76f8b6b359\transformed\annotation-experimental-1.3.0\AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.android.libraries.identity.googleid:googleid:1.1.0] C:\Users\oscar\.gradle\caches\transforms-3\6cbc1fab4c2186088bad28f290189f6e\transformed\googleid-1.1.0\AndroidManifest.xml:2:1-7:12
+MERGED from [io.grpc:grpc-android:1.62.2] C:\Users\oscar\.gradle\caches\transforms-3\690cbed968f0cee5b918dc0bed28a02b\transformed\grpc-android-1.62.2\AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.firebase:protolite-well-known-types:18.0.0] C:\Users\oscar\.gradle\caches\transforms-3\5f4050fb9dba2feabe92d8be05c5f44e\transformed\protolite-well-known-types-18.0.0\AndroidManifest.xml:2:1-11:12
+MERGED from [com.google.android.play:core-common:2.0.3] C:\Users\oscar\.gradle\caches\transforms-3\98945492e03663d1a7ac65879ff9efcf\transformed\core-common-2.0.3\AndroidManifest.xml:2:1-21:12
+	package
+		INJECTED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml
+	android:versionCode
+		INJECTED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml:2:11-69
+uses-permission#android.permission.INTERNET
+ADDED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml:5:5-67
+MERGED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\oscar\.gradle\caches\transforms-3\a3b4cfc7a5521afcf48950e93ebcb339\transformed\firebase-auth-23.1.0\AndroidManifest.xml:25:5-67
+MERGED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\oscar\.gradle\caches\transforms-3\a3b4cfc7a5521afcf48950e93ebcb339\transformed\firebase-auth-23.1.0\AndroidManifest.xml:25:5-67
+MERGED from [com.google.firebase:firebase-firestore:25.1.1] C:\Users\oscar\.gradle\caches\transforms-3\c41a8e5025fc41e913d5b3e2f4eaf0a0\transformed\firebase-firestore-25.1.1\AndroidManifest.xml:11:5-67
+MERGED from [com.google.firebase:firebase-firestore:25.1.1] C:\Users\oscar\.gradle\caches\transforms-3\c41a8e5025fc41e913d5b3e2f4eaf0a0\transformed\firebase-firestore-25.1.1\AndroidManifest.xml:11:5-67
+MERGED from [com.google.android.gms:play-services-measurement:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\b05958309c7fb221798a5504c0421e44\transformed\play-services-measurement-22.1.2\AndroidManifest.xml:23:5-67
+MERGED from [com.google.android.gms:play-services-measurement:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\b05958309c7fb221798a5504c0421e44\transformed\play-services-measurement-22.1.2\AndroidManifest.xml:23:5-67
+MERGED from [com.google.android.gms:play-services-measurement-api:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\124feb3b61e8f8e2fd2d26514ed74d85\transformed\play-services-measurement-api-22.1.2\AndroidManifest.xml:22:5-67
+MERGED from [com.google.android.gms:play-services-measurement-api:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\124feb3b61e8f8e2fd2d26514ed74d85\transformed\play-services-measurement-api-22.1.2\AndroidManifest.xml:22:5-67
+MERGED from [com.google.firebase:firebase-storage:21.0.1] C:\Users\oscar\.gradle\caches\transforms-3\d687fcd3332a08e953796974656aa642\transformed\firebase-storage-21.0.1\AndroidManifest.xml:24:5-67
+MERGED from [com.google.firebase:firebase-storage:21.0.1] C:\Users\oscar\.gradle\caches\transforms-3\d687fcd3332a08e953796974656aa642\transformed\firebase-storage-21.0.1\AndroidManifest.xml:24:5-67
+MERGED from [com.google.android.recaptcha:recaptcha:18.5.1] C:\Users\oscar\.gradle\caches\transforms-3\a8ca9418e9304c2b4c8757b2a0285a3e\transformed\recaptcha-18.5.1\AndroidManifest.xml:7:5-67
+MERGED from [com.google.android.recaptcha:recaptcha:18.5.1] C:\Users\oscar\.gradle\caches\transforms-3\a8ca9418e9304c2b4c8757b2a0285a3e\transformed\recaptcha-18.5.1\AndroidManifest.xml:7:5-67
+MERGED from [com.google.firebase:firebase-installations:18.0.0] C:\Users\oscar\.gradle\caches\transforms-3\3134768fa07a690fce8a5ba09eb6d831\transformed\firebase-installations-18.0.0\AndroidManifest.xml:8:5-67
+MERGED from [com.google.firebase:firebase-installations:18.0.0] C:\Users\oscar\.gradle\caches\transforms-3\3134768fa07a690fce8a5ba09eb6d831\transformed\firebase-installations-18.0.0\AndroidManifest.xml:8:5-67
+MERGED from [com.google.android.gms:play-services-measurement-impl:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\2f192f0b94909914cfd087be6e1a2675\transformed\play-services-measurement-impl-22.1.2\AndroidManifest.xml:23:5-67
+MERGED from [com.google.android.gms:play-services-measurement-impl:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\2f192f0b94909914cfd087be6e1a2675\transformed\play-services-measurement-impl-22.1.2\AndroidManifest.xml:23:5-67
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\0923c30159819950e27afe67bfe8adcb\transformed\play-services-measurement-sdk-api-22.1.2\AndroidManifest.xml:23:5-67
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\0923c30159819950e27afe67bfe8adcb\transformed\play-services-measurement-sdk-api-22.1.2\AndroidManifest.xml:23:5-67
+	android:name
+		ADDED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml:5:22-64
+uses-permission#android.permission.READ_EXTERNAL_STORAGE
+ADDED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml:8:5-9:38
+	android:maxSdkVersion
+		ADDED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml:9:9-35
+	android:name
+		ADDED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml:8:22-77
+uses-permission#android.permission.READ_MEDIA_IMAGES
+ADDED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml:10:5-76
+	android:name
+		ADDED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml:10:22-73
+application
+ADDED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml:12:5-97:19
+INJECTED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml:12:5-97:19
+MERGED from [com.google.android.material:material:1.11.0] C:\Users\oscar\.gradle\caches\transforms-3\9d52776323dcb1c100aaa27e48ea9a37\transformed\material-1.11.0\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.11.0] C:\Users\oscar\.gradle\caches\transforms-3\9d52776323dcb1c100aaa27e48ea9a37\transformed\material-1.11.0\AndroidManifest.xml:22:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\oscar\.gradle\caches\transforms-3\42a381554f5ee00ae34b1431060405fd\transformed\constraintlayout-2.1.4\AndroidManifest.xml:9:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\oscar\.gradle\caches\transforms-3\42a381554f5ee00ae34b1431060405fd\transformed\constraintlayout-2.1.4\AndroidManifest.xml:9:5-20
+MERGED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\oscar\.gradle\caches\transforms-3\a3b4cfc7a5521afcf48950e93ebcb339\transformed\firebase-auth-23.1.0\AndroidManifest.xml:28:5-73:19
+MERGED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\oscar\.gradle\caches\transforms-3\a3b4cfc7a5521afcf48950e93ebcb339\transformed\firebase-auth-23.1.0\AndroidManifest.xml:28:5-73:19
+MERGED from [com.google.firebase:firebase-firestore:25.1.1] C:\Users\oscar\.gradle\caches\transforms-3\c41a8e5025fc41e913d5b3e2f4eaf0a0\transformed\firebase-firestore-25.1.1\AndroidManifest.xml:13:5-24:19
+MERGED from [com.google.firebase:firebase-firestore:25.1.1] C:\Users\oscar\.gradle\caches\transforms-3\c41a8e5025fc41e913d5b3e2f4eaf0a0\transformed\firebase-firestore-25.1.1\AndroidManifest.xml:13:5-24:19
+MERGED from [com.google.firebase:firebase-analytics:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\9a9a2c54c08b5d8a0fe9b6e0e5159cdf\transformed\firebase-analytics-22.1.2\AndroidManifest.xml:7:5-20
+MERGED from [com.google.firebase:firebase-analytics:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\9a9a2c54c08b5d8a0fe9b6e0e5159cdf\transformed\firebase-analytics-22.1.2\AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-measurement:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\b05958309c7fb221798a5504c0421e44\transformed\play-services-measurement-22.1.2\AndroidManifest.xml:28:5-44:19
+MERGED from [com.google.android.gms:play-services-measurement:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\b05958309c7fb221798a5504c0421e44\transformed\play-services-measurement-22.1.2\AndroidManifest.xml:28:5-44:19
+MERGED from [com.google.android.gms:play-services-measurement-api:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\124feb3b61e8f8e2fd2d26514ed74d85\transformed\play-services-measurement-api-22.1.2\AndroidManifest.xml:29:5-41:19
+MERGED from [com.google.android.gms:play-services-measurement-api:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\124feb3b61e8f8e2fd2d26514ed74d85\transformed\play-services-measurement-api-22.1.2\AndroidManifest.xml:29:5-41:19
+MERGED from [com.google.android.gms:play-services-measurement-sdk:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\da19b0bc6326351559c9d654aac953c6\transformed\play-services-measurement-sdk-22.1.2\AndroidManifest.xml:22:5-23:19
+MERGED from [com.google.android.gms:play-services-measurement-sdk:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\da19b0bc6326351559c9d654aac953c6\transformed\play-services-measurement-sdk-22.1.2\AndroidManifest.xml:22:5-23:19
+MERGED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\oscar\.gradle\caches\transforms-3\7fedbd2caa2b7249cb1fbb7d703d91d3\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:23:5-42:19
+MERGED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\oscar\.gradle\caches\transforms-3\7fedbd2caa2b7249cb1fbb7d703d91d3\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:23:5-42:19
+MERGED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\oscar\.gradle\caches\transforms-3\fe8db4c0b0071c6c60720782e3badfcb\transformed\play-services-auth-20.7.0\AndroidManifest.xml:22:5-38:19
+MERGED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\oscar\.gradle\caches\transforms-3\fe8db4c0b0071c6c60720782e3badfcb\transformed\play-services-auth-20.7.0\AndroidManifest.xml:22:5-38:19
+MERGED from [com.google.firebase:firebase-storage:21.0.1] C:\Users\oscar\.gradle\caches\transforms-3\d687fcd3332a08e953796974656aa642\transformed\firebase-storage-21.0.1\AndroidManifest.xml:26:5-37:19
+MERGED from [com.google.firebase:firebase-storage:21.0.1] C:\Users\oscar\.gradle\caches\transforms-3\d687fcd3332a08e953796974656aa642\transformed\firebase-storage-21.0.1\AndroidManifest.xml:26:5-37:19
+MERGED from [com.google.android.play:integrity:1.3.0] C:\Users\oscar\.gradle\caches\transforms-3\21fda76c155eb4264e8db21a0e9b7f97\transformed\integrity-1.3.0\AndroidManifest.xml:5:5-6:19
+MERGED from [com.google.android.play:integrity:1.3.0] C:\Users\oscar\.gradle\caches\transforms-3\21fda76c155eb4264e8db21a0e9b7f97\transformed\integrity-1.3.0\AndroidManifest.xml:5:5-6:19
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] C:\Users\oscar\.gradle\caches\transforms-3\20855f5588641931ca852a59ae0c0c0d\transformed\firebase-auth-interop-20.0.0\AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] C:\Users\oscar\.gradle\caches\transforms-3\20855f5588641931ca852a59ae0c0c0d\transformed\firebase-auth-interop-20.0.0\AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.firebase:firebase-appcheck:18.0.0] C:\Users\oscar\.gradle\caches\transforms-3\cffb289529d4f62748c61250c03720bd\transformed\firebase-appcheck-18.0.0\AndroidManifest.xml:21:5-32:19
+MERGED from [com.google.firebase:firebase-appcheck:18.0.0] C:\Users\oscar\.gradle\caches\transforms-3\cffb289529d4f62748c61250c03720bd\transformed\firebase-appcheck-18.0.0\AndroidManifest.xml:21:5-32:19
+MERGED from [com.google.firebase:firebase-installations:18.0.0] C:\Users\oscar\.gradle\caches\transforms-3\3134768fa07a690fce8a5ba09eb6d831\transformed\firebase-installations-18.0.0\AndroidManifest.xml:11:5-22:19
+MERGED from [com.google.firebase:firebase-installations:18.0.0] C:\Users\oscar\.gradle\caches\transforms-3\3134768fa07a690fce8a5ba09eb6d831\transformed\firebase-installations-18.0.0\AndroidManifest.xml:11:5-22:19
+MERGED from [com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\oscar\.gradle\caches\transforms-3\aa784b87dba5146b229a153d2e318299\transformed\firebase-common-ktx-21.0.0\AndroidManifest.xml:8:5-16:19
+MERGED from [com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\oscar\.gradle\caches\transforms-3\aa784b87dba5146b229a153d2e318299\transformed\firebase-common-ktx-21.0.0\AndroidManifest.xml:8:5-16:19
+MERGED from [com.google.firebase:firebase-common:21.0.0] C:\Users\oscar\.gradle\caches\transforms-3\4a06dc59b16f8bd03fb376126ed679e0\transformed\firebase-common-21.0.0\AndroidManifest.xml:22:5-39:19
+MERGED from [com.google.firebase:firebase-common:21.0.0] C:\Users\oscar\.gradle\caches\transforms-3\4a06dc59b16f8bd03fb376126ed679e0\transformed\firebase-common-21.0.0\AndroidManifest.xml:22:5-39:19
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.1.0] C:\Users\oscar\.gradle\caches\transforms-3\6c600bc10f7050be5ff0c590a6fabd6c\transformed\firebase-appcheck-interop-17.1.0\AndroidManifest.xml:21:5-20
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.1.0] C:\Users\oscar\.gradle\caches\transforms-3\6c600bc10f7050be5ff0c590a6fabd6c\transformed\firebase-appcheck-interop-17.1.0\AndroidManifest.xml:21:5-20
+MERGED from [com.google.android.gms:play-services-measurement-impl:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\2f192f0b94909914cfd087be6e1a2675\transformed\play-services-measurement-impl-22.1.2\AndroidManifest.xml:29:5-30:19
+MERGED from [com.google.android.gms:play-services-measurement-impl:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\2f192f0b94909914cfd087be6e1a2675\transformed\play-services-measurement-impl-22.1.2\AndroidManifest.xml:29:5-30:19
+MERGED from [com.google.android.gms:play-services-fido:20.1.0] C:\Users\oscar\.gradle\caches\transforms-3\5d5951c3f5afbe70d6193d571b8506ac\transformed\play-services-fido-20.1.0\AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.android.gms:play-services-fido:20.1.0] C:\Users\oscar\.gradle\caches\transforms-3\5d5951c3f5afbe70d6193d571b8506ac\transformed\play-services-fido-20.1.0\AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.android.gms:play-services-stats:17.0.2] C:\Users\oscar\.gradle\caches\transforms-3\a174602ea9028d8d98230893cff977a6\transformed\play-services-stats-17.0.2\AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-stats:17.0.2] C:\Users\oscar\.gradle\caches\transforms-3\a174602ea9028d8d98230893cff977a6\transformed\play-services-stats-17.0.2\AndroidManifest.xml:7:5-20
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\oscar\.gradle\caches\transforms-3\a9285a9f62b7e6867c3cd91cb9659102\transformed\emoji2-1.2.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\oscar\.gradle\caches\transforms-3\a9285a9f62b7e6867c3cd91cb9659102\transformed\emoji2-1.2.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\oscar\.gradle\caches\transforms-3\25812f119905a53ad1b78132c795ad80\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\oscar\.gradle\caches\transforms-3\25812f119905a53ad1b78132c795ad80\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] C:\Users\oscar\.gradle\caches\transforms-3\d9f73a444cae873fbd0eb4e38777fe96\transformed\ads-adservices-1.0.0-beta05\AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] C:\Users\oscar\.gradle\caches\transforms-3\d9f73a444cae873fbd0eb4e38777fe96\transformed\ads-adservices-1.0.0-beta05\AndroidManifest.xml:22:5-26:19
+MERGED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\oscar\.gradle\caches\transforms-3\26539de5f516dca10cc12669e61639cd\transformed\play-services-base-18.5.0\AndroidManifest.xml:4:5-6:19
+MERGED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\oscar\.gradle\caches\transforms-3\26539de5f516dca10cc12669e61639cd\transformed\play-services-base-18.5.0\AndroidManifest.xml:4:5-6:19
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\oscar\.gradle\caches\transforms-3\760d050d2a602ea4a2d79d2b58e0eedd\transformed\play-services-tasks-18.2.0\AndroidManifest.xml:4:5-20
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\oscar\.gradle\caches\transforms-3\760d050d2a602ea4a2d79d2b58e0eedd\transformed\play-services-tasks-18.2.0\AndroidManifest.xml:4:5-20
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] C:\Users\oscar\.gradle\caches\transforms-3\e9bccb9e92e9056dbca6a6166de9df3d\transformed\play-services-ads-identifier-18.0.0\AndroidManifest.xml:25:5-20
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] C:\Users\oscar\.gradle\caches\transforms-3\e9bccb9e92e9056dbca6a6166de9df3d\transformed\play-services-ads-identifier-18.0.0\AndroidManifest.xml:25:5-20
+MERGED from [com.google.android.gms:play-services-measurement-base:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\d1a78c9ed50981f5bcf03c4c86461415\transformed\play-services-measurement-base-22.1.2\AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-measurement-base:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\d1a78c9ed50981f5bcf03c4c86461415\transformed\play-services-measurement-base-22.1.2\AndroidManifest.xml:7:5-20
+MERGED from [com.google.firebase:firebase-measurement-connector:19.0.0] C:\Users\oscar\.gradle\caches\transforms-3\c92739ecf8ce29521df1da3efd0e5f71\transformed\firebase-measurement-connector-19.0.0\AndroidManifest.xml:22:5-23:19
+MERGED from [com.google.firebase:firebase-measurement-connector:19.0.0] C:\Users\oscar\.gradle\caches\transforms-3\c92739ecf8ce29521df1da3efd0e5f71\transformed\firebase-measurement-connector-19.0.0\AndroidManifest.xml:22:5-23:19
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\oscar\.gradle\caches\transforms-3\f98422aac135ffb0147846d518093662\transformed\play-services-basement-18.4.0\AndroidManifest.xml:5:5-7:19
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\oscar\.gradle\caches\transforms-3\f98422aac135ffb0147846d518093662\transformed\play-services-basement-18.4.0\AndroidManifest.xml:5:5-7:19
+MERGED from [androidx.core:core:1.12.0] C:\Users\oscar\.gradle\caches\transforms-3\9bcbeb43b6897b109dbbd65ec6d4b6f4\transformed\core-1.12.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.12.0] C:\Users\oscar\.gradle\caches\transforms-3\9bcbeb43b6897b109dbbd65ec6d4b6f4\transformed\core-1.12.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\oscar\.gradle\caches\transforms-3\40341d6a25570b090d6299551a17f140\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\oscar\.gradle\caches\transforms-3\40341d6a25570b090d6299551a17f140\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\oscar\.gradle\caches\transforms-3\148beae52568cee0d1c73577812ebf6a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\oscar\.gradle\caches\transforms-3\148beae52568cee0d1c73577812ebf6a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\oscar\.gradle\caches\transforms-3\104345d9ad88faa422b9536bf50f6847\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\oscar\.gradle\caches\transforms-3\104345d9ad88faa422b9536bf50f6847\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [com.google.android.play:core-common:2.0.3] C:\Users\oscar\.gradle\caches\transforms-3\98945492e03663d1a7ac65879ff9efcf\transformed\core-common-2.0.3\AndroidManifest.xml:11:5-19:19
+MERGED from [com.google.android.play:core-common:2.0.3] C:\Users\oscar\.gradle\caches\transforms-3\98945492e03663d1a7ac65879ff9efcf\transformed\core-common-2.0.3\AndroidManifest.xml:11:5-19:19
+	android:extractNativeLibs
+		INJECTED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.12.0] C:\Users\oscar\.gradle\caches\transforms-3\9bcbeb43b6897b109dbbd65ec6d4b6f4\transformed\core-1.12.0\AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml:17:9-35
+	android:label
+		ADDED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml:15:9-41
+	android:roundIcon
+		ADDED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml:16:9-49
+	android:icon
+		ADDED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml:14:9-44
+	android:allowBackup
+		ADDED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml:13:9-35
+	android:theme
+		ADDED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml:18:9-48
+activity#com.SOSteamos.androidapp.SplashActivity
+ADDED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml:21:9-29:20
+	android:screenOrientation
+		ADDED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml:24:13-49
+	android:exported
+		ADDED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml:23:13-36
+	android:name
+		ADDED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml:22:13-43
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml:25:13-28:29
+action#android.intent.action.MAIN
+ADDED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml:26:17-69
+	android:name
+		ADDED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml:26:25-66
+category#android.intent.category.LAUNCHER
+ADDED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml:27:17-77
+	android:name
+		ADDED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml:27:27-74
+activity#com.SOSteamos.androidapp.AuthMenuActivity
+ADDED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml:32:9-35:52
+	android:screenOrientation
+		ADDED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml:35:13-49
+	android:exported
+		ADDED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml:34:13-37
+	android:name
+		ADDED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml:33:13-45
+activity#com.SOSteamos.androidapp.LoginActivity
+ADDED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml:38:9-41:52
+	android:screenOrientation
+		ADDED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml:41:13-49
+	android:exported
+		ADDED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml:40:13-37
+	android:name
+		ADDED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml:39:13-42
+activity#com.SOSteamos.androidapp.RegisterActivity
+ADDED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml:44:9-47:52
+	android:screenOrientation
+		ADDED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml:47:13-49
+	android:exported
+		ADDED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml:46:13-37
+	android:name
+		ADDED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml:45:13-45
+activity#com.SOSteamos.androidapp.MainActivity
+ADDED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml:50:9-53:52
+	android:screenOrientation
+		ADDED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml:53:13-49
+	android:exported
+		ADDED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml:52:13-37
+	android:name
+		ADDED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml:51:13-41
+activity#com.SOSteamos.androidapp.IntegrantesActivity
+ADDED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml:56:9-59:52
+	android:screenOrientation
+		ADDED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml:59:13-49
+	android:exported
+		ADDED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml:58:13-37
+	android:name
+		ADDED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml:57:13-48
+activity#com.SOSteamos.androidapp.DetalleIntegranteActivity
+ADDED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml:62:9-65:52
+	android:screenOrientation
+		ADDED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml:65:13-49
+	android:exported
+		ADDED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml:64:13-37
+	android:name
+		ADDED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml:63:13-54
+activity#com.SOSteamos.androidapp.FundamentalesActivity
+ADDED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml:68:9-71:52
+	android:screenOrientation
+		ADDED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml:71:13-49
+	android:exported
+		ADDED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml:70:13-37
+	android:name
+		ADDED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml:69:13-50
+activity#com.SOSteamos.androidapp.ProyectoActivity
+ADDED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml:74:9-77:52
+	android:screenOrientation
+		ADDED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml:77:13-49
+	android:exported
+		ADDED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml:76:13-37
+	android:name
+		ADDED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml:75:13-45
+activity#com.SOSteamos.androidapp.IntroduccionActivity
+ADDED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml:80:9-83:52
+	android:screenOrientation
+		ADDED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml:83:13-49
+	android:exported
+		ADDED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml:82:13-37
+	android:name
+		ADDED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml:81:13-49
+activity#com.SOSteamos.androidapp.ConclusionesActivity
+ADDED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml:86:9-89:52
+	android:screenOrientation
+		ADDED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml:89:13-49
+	android:exported
+		ADDED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml:88:13-37
+	android:name
+		ADDED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml:87:13-49
+activity#com.SOSteamos.androidapp.ReferenciasActivity
+ADDED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml:92:9-95:52
+	android:screenOrientation
+		ADDED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml:95:13-49
+	android:exported
+		ADDED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml:94:13-37
+	android:name
+		ADDED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml:93:13-48
+uses-sdk
+INJECTED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml
+INJECTED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml
+MERGED from [androidx.databinding:viewbinding:8.2.2] C:\Users\oscar\.gradle\caches\transforms-3\128fdb465a4c8dfbe8135ef4b3ad1acd\transformed\viewbinding-8.2.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.databinding:viewbinding:8.2.2] C:\Users\oscar\.gradle\caches\transforms-3\128fdb465a4c8dfbe8135ef4b3ad1acd\transformed\viewbinding-8.2.2\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.material:material:1.11.0] C:\Users\oscar\.gradle\caches\transforms-3\9d52776323dcb1c100aaa27e48ea9a37\transformed\material-1.11.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.11.0] C:\Users\oscar\.gradle\caches\transforms-3\9d52776323dcb1c100aaa27e48ea9a37\transformed\material-1.11.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\oscar\.gradle\caches\transforms-3\42a381554f5ee00ae34b1431060405fd\transformed\constraintlayout-2.1.4\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\oscar\.gradle\caches\transforms-3\42a381554f5ee00ae34b1431060405fd\transformed\constraintlayout-2.1.4\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\oscar\.gradle\caches\transforms-3\20c0ae8f9246696beda936073ca8410d\transformed\appcompat-resources-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\oscar\.gradle\caches\transforms-3\20c0ae8f9246696beda936073ca8410d\transformed\appcompat-resources-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] C:\Users\oscar\.gradle\caches\transforms-3\560667286996a686563c86b8b2bd51d7\transformed\appcompat-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] C:\Users\oscar\.gradle\caches\transforms-3\560667286996a686563c86b8b2bd51d7\transformed\appcompat-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [com.github.bumptech.glide:glide:4.16.0] C:\Users\oscar\.gradle\caches\transforms-3\16b7b59e4d42fede5d875321d908c18a\transformed\glide-4.16.0\AndroidManifest.xml:5:5-7:41
+MERGED from [com.github.bumptech.glide:glide:4.16.0] C:\Users\oscar\.gradle\caches\transforms-3\16b7b59e4d42fede5d875321d908c18a\transformed\glide-4.16.0\AndroidManifest.xml:5:5-7:41
+MERGED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\oscar\.gradle\caches\transforms-3\a3b4cfc7a5521afcf48950e93ebcb339\transformed\firebase-auth-23.1.0\AndroidManifest.xml:21:5-23:151
+MERGED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\oscar\.gradle\caches\transforms-3\a3b4cfc7a5521afcf48950e93ebcb339\transformed\firebase-auth-23.1.0\AndroidManifest.xml:21:5-23:151
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\oscar\.gradle\caches\transforms-3\22ff44be506d0bd9195873319eae45ae\transformed\viewpager2-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\oscar\.gradle\caches\transforms-3\22ff44be506d0bd9195873319eae45ae\transformed\viewpager2-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [com.google.firebase:firebase-firestore:25.1.1] C:\Users\oscar\.gradle\caches\transforms-3\c41a8e5025fc41e913d5b3e2f4eaf0a0\transformed\firebase-firestore-25.1.1\AndroidManifest.xml:6:5-44
+MERGED from [com.google.firebase:firebase-firestore:25.1.1] C:\Users\oscar\.gradle\caches\transforms-3\c41a8e5025fc41e913d5b3e2f4eaf0a0\transformed\firebase-firestore-25.1.1\AndroidManifest.xml:6:5-44
+MERGED from [com.google.firebase:firebase-analytics:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\9a9a2c54c08b5d8a0fe9b6e0e5159cdf\transformed\firebase-analytics-22.1.2\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-analytics:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\9a9a2c54c08b5d8a0fe9b6e0e5159cdf\transformed\firebase-analytics-22.1.2\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-measurement:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\b05958309c7fb221798a5504c0421e44\transformed\play-services-measurement-22.1.2\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\b05958309c7fb221798a5504c0421e44\transformed\play-services-measurement-22.1.2\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-api:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\124feb3b61e8f8e2fd2d26514ed74d85\transformed\play-services-measurement-api-22.1.2\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-api:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\124feb3b61e8f8e2fd2d26514ed74d85\transformed\play-services-measurement-api-22.1.2\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-sdk:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\da19b0bc6326351559c9d654aac953c6\transformed\play-services-measurement-sdk-22.1.2\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-sdk:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\da19b0bc6326351559c9d654aac953c6\transformed\play-services-measurement-sdk-22.1.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.credentials:credentials:1.2.0-rc01] C:\Users\oscar\.gradle\caches\transforms-3\05d080d8a9962e72094497efa6534a75\transformed\credentials-1.2.0-rc01\AndroidManifest.xml:5:5-44
+MERGED from [androidx.credentials:credentials:1.2.0-rc01] C:\Users\oscar\.gradle\caches\transforms-3\05d080d8a9962e72094497efa6534a75\transformed\credentials-1.2.0-rc01\AndroidManifest.xml:5:5-44
+MERGED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\oscar\.gradle\caches\transforms-3\7fedbd2caa2b7249cb1fbb7d703d91d3\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:21:5-44
+MERGED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\oscar\.gradle\caches\transforms-3\7fedbd2caa2b7249cb1fbb7d703d91d3\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:21:5-44
+MERGED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\oscar\.gradle\caches\transforms-3\fe8db4c0b0071c6c60720782e3badfcb\transformed\play-services-auth-20.7.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\oscar\.gradle\caches\transforms-3\fe8db4c0b0071c6c60720782e3badfcb\transformed\play-services-auth-20.7.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-auth-api-phone:18.0.2] C:\Users\oscar\.gradle\caches\transforms-3\025f2ce15cfdff28f5be8eb408761117\transformed\play-services-auth-api-phone-18.0.2\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-auth-api-phone:18.0.2] C:\Users\oscar\.gradle\caches\transforms-3\025f2ce15cfdff28f5be8eb408761117\transformed\play-services-auth-api-phone-18.0.2\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-storage:21.0.1] C:\Users\oscar\.gradle\caches\transforms-3\d687fcd3332a08e953796974656aa642\transformed\firebase-storage-21.0.1\AndroidManifest.xml:19:5-44
+MERGED from [com.google.firebase:firebase-storage:21.0.1] C:\Users\oscar\.gradle\caches\transforms-3\d687fcd3332a08e953796974656aa642\transformed\firebase-storage-21.0.1\AndroidManifest.xml:19:5-44
+MERGED from [com.google.android.recaptcha:recaptcha:18.5.1] C:\Users\oscar\.gradle\caches\transforms-3\a8ca9418e9304c2b4c8757b2a0285a3e\transformed\recaptcha-18.5.1\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.recaptcha:recaptcha:18.5.1] C:\Users\oscar\.gradle\caches\transforms-3\a8ca9418e9304c2b4c8757b2a0285a3e\transformed\recaptcha-18.5.1\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.play:integrity:1.3.0] C:\Users\oscar\.gradle\caches\transforms-3\21fda76c155eb4264e8db21a0e9b7f97\transformed\integrity-1.3.0\AndroidManifest.xml:4:5-44
+MERGED from [com.google.android.play:integrity:1.3.0] C:\Users\oscar\.gradle\caches\transforms-3\21fda76c155eb4264e8db21a0e9b7f97\transformed\integrity-1.3.0\AndroidManifest.xml:4:5-44
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] C:\Users\oscar\.gradle\caches\transforms-3\20855f5588641931ca852a59ae0c0c0d\transformed\firebase-auth-interop-20.0.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] C:\Users\oscar\.gradle\caches\transforms-3\20855f5588641931ca852a59ae0c0c0d\transformed\firebase-auth-interop-20.0.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-appcheck:18.0.0] C:\Users\oscar\.gradle\caches\transforms-3\cffb289529d4f62748c61250c03720bd\transformed\firebase-appcheck-18.0.0\AndroidManifest.xml:18:5-44
+MERGED from [com.google.firebase:firebase-appcheck:18.0.0] C:\Users\oscar\.gradle\caches\transforms-3\cffb289529d4f62748c61250c03720bd\transformed\firebase-appcheck-18.0.0\AndroidManifest.xml:18:5-44
+MERGED from [com.google.firebase:firebase-installations:18.0.0] C:\Users\oscar\.gradle\caches\transforms-3\3134768fa07a690fce8a5ba09eb6d831\transformed\firebase-installations-18.0.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-installations:18.0.0] C:\Users\oscar\.gradle\caches\transforms-3\3134768fa07a690fce8a5ba09eb6d831\transformed\firebase-installations-18.0.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\oscar\.gradle\caches\transforms-3\aa784b87dba5146b229a153d2e318299\transformed\firebase-common-ktx-21.0.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\oscar\.gradle\caches\transforms-3\aa784b87dba5146b229a153d2e318299\transformed\firebase-common-ktx-21.0.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-common:21.0.0] C:\Users\oscar\.gradle\caches\transforms-3\4a06dc59b16f8bd03fb376126ed679e0\transformed\firebase-common-21.0.0\AndroidManifest.xml:19:5-44
+MERGED from [com.google.firebase:firebase-common:21.0.0] C:\Users\oscar\.gradle\caches\transforms-3\4a06dc59b16f8bd03fb376126ed679e0\transformed\firebase-common-21.0.0\AndroidManifest.xml:19:5-44
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.1.0] C:\Users\oscar\.gradle\caches\transforms-3\6c600bc10f7050be5ff0c590a6fabd6c\transformed\firebase-appcheck-interop-17.1.0\AndroidManifest.xml:18:5-44
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.1.0] C:\Users\oscar\.gradle\caches\transforms-3\6c600bc10f7050be5ff0c590a6fabd6c\transformed\firebase-appcheck-interop-17.1.0\AndroidManifest.xml:18:5-44
+MERGED from [com.google.android.gms:play-services-measurement-impl:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\2f192f0b94909914cfd087be6e1a2675\transformed\play-services-measurement-impl-22.1.2\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-impl:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\2f192f0b94909914cfd087be6e1a2675\transformed\play-services-measurement-impl-22.1.2\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-fido:20.1.0] C:\Users\oscar\.gradle\caches\transforms-3\5d5951c3f5afbe70d6193d571b8506ac\transformed\play-services-fido-20.1.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-fido:20.1.0] C:\Users\oscar\.gradle\caches\transforms-3\5d5951c3f5afbe70d6193d571b8506ac\transformed\play-services-fido-20.1.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\oscar\.gradle\caches\transforms-3\0a48bb89e6fb67d9099b30ead4b221bd\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\oscar\.gradle\caches\transforms-3\0a48bb89e6fb67d9099b30ead4b221bd\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-stats:17.0.2] C:\Users\oscar\.gradle\caches\transforms-3\a174602ea9028d8d98230893cff977a6\transformed\play-services-stats-17.0.2\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-stats:17.0.2] C:\Users\oscar\.gradle\caches\transforms-3\a174602ea9028d8d98230893cff977a6\transformed\play-services-stats-17.0.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\oscar\.gradle\caches\transforms-3\ec54db57a20774cf0349aac9e945fd98\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\oscar\.gradle\caches\transforms-3\ec54db57a20774cf0349aac9e945fd98\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\oscar\.gradle\caches\transforms-3\4a239d0defde9a47ec109d436fe4f851\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\oscar\.gradle\caches\transforms-3\4a239d0defde9a47ec109d436fe4f851\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] C:\Users\oscar\.gradle\caches\transforms-3\898554746fb9115a0e97253af518a69c\transformed\emoji2-views-helper-1.2.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] C:\Users\oscar\.gradle\caches\transforms-3\898554746fb9115a0e97253af518a69c\transformed\emoji2-views-helper-1.2.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\oscar\.gradle\caches\transforms-3\a9285a9f62b7e6867c3cd91cb9659102\transformed\emoji2-1.2.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\oscar\.gradle\caches\transforms-3\a9285a9f62b7e6867c3cd91cb9659102\transformed\emoji2-1.2.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\oscar\.gradle\caches\transforms-3\0541a2a97695691cd36397213b9ef313\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\oscar\.gradle\caches\transforms-3\0541a2a97695691cd36397213b9ef313\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.1] C:\Users\oscar\.gradle\caches\transforms-3\8361c9b3211393fef97381c325bbf8ca\transformed\lifecycle-livedata-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.1] C:\Users\oscar\.gradle\caches\transforms-3\8361c9b3211393fef97381c325bbf8ca\transformed\lifecycle-livedata-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\oscar\.gradle\caches\transforms-3\25812f119905a53ad1b78132c795ad80\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\oscar\.gradle\caches\transforms-3\25812f119905a53ad1b78132c795ad80\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.1] C:\Users\oscar\.gradle\caches\transforms-3\291dfdb84d06227940901ab029511226\transformed\lifecycle-livedata-core-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.1] C:\Users\oscar\.gradle\caches\transforms-3\291dfdb84d06227940901ab029511226\transformed\lifecycle-livedata-core-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.1] C:\Users\oscar\.gradle\caches\transforms-3\217b401e3c942e6bb0085712530e409d\transformed\lifecycle-viewmodel-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.1] C:\Users\oscar\.gradle\caches\transforms-3\217b401e3c942e6bb0085712530e409d\transformed\lifecycle-viewmodel-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.1] C:\Users\oscar\.gradle\caches\transforms-3\58c85d7d3c4b6d76dd488af59d857b2a\transformed\lifecycle-runtime-2.6.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.1] C:\Users\oscar\.gradle\caches\transforms-3\58c85d7d3c4b6d76dd488af59d857b2a\transformed\lifecycle-runtime-2.6.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.1] C:\Users\oscar\.gradle\caches\transforms-3\d4293090b17c8b7aa2384650fa1ae11d\transformed\lifecycle-viewmodel-savedstate-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.1] C:\Users\oscar\.gradle\caches\transforms-3\d4293090b17c8b7aa2384650fa1ae11d\transformed\lifecycle-viewmodel-savedstate-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.privacysandbox.ads:ads-adservices-java:1.0.0-beta05] C:\Users\oscar\.gradle\caches\transforms-3\8999d5dda701f577434058ba731ca416\transformed\ads-adservices-java-1.0.0-beta05\AndroidManifest.xml:5:5-44
+MERGED from [androidx.privacysandbox.ads:ads-adservices-java:1.0.0-beta05] C:\Users\oscar\.gradle\caches\transforms-3\8999d5dda701f577434058ba731ca416\transformed\ads-adservices-java-1.0.0-beta05\AndroidManifest.xml:5:5-44
+MERGED from [androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] C:\Users\oscar\.gradle\caches\transforms-3\d9f73a444cae873fbd0eb4e38777fe96\transformed\ads-adservices-1.0.0-beta05\AndroidManifest.xml:20:5-44
+MERGED from [androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] C:\Users\oscar\.gradle\caches\transforms-3\d9f73a444cae873fbd0eb4e38777fe96\transformed\ads-adservices-1.0.0-beta05\AndroidManifest.xml:20:5-44
+MERGED from [com.google.firebase:firebase-database-collection:18.0.1] C:\Users\oscar\.gradle\caches\transforms-3\9b7ee3b944de8df72b455160afd347ab\transformed\firebase-database-collection-18.0.1\AndroidManifest.xml:5:5-7:41
+MERGED from [com.google.firebase:firebase-database-collection:18.0.1] C:\Users\oscar\.gradle\caches\transforms-3\9b7ee3b944de8df72b455160afd347ab\transformed\firebase-database-collection-18.0.1\AndroidManifest.xml:5:5-7:41
+MERGED from [com.google.android.gms:play-services-auth-base:18.0.4] C:\Users\oscar\.gradle\caches\transforms-3\a05fa2c94b13e4da60a200e0e1ce4284\transformed\play-services-auth-base-18.0.4\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-auth-base:18.0.4] C:\Users\oscar\.gradle\caches\transforms-3\a05fa2c94b13e4da60a200e0e1ce4284\transformed\play-services-auth-base-18.0.4\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\oscar\.gradle\caches\transforms-3\26539de5f516dca10cc12669e61639cd\transformed\play-services-base-18.5.0\AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\oscar\.gradle\caches\transforms-3\26539de5f516dca10cc12669e61639cd\transformed\play-services-base-18.5.0\AndroidManifest.xml:3:5-44
+MERGED from [com.google.firebase:firebase-installations-interop:17.1.1] C:\Users\oscar\.gradle\caches\transforms-3\f77517378cba105874f5bdd39375ef10\transformed\firebase-installations-interop-17.1.1\AndroidManifest.xml:17:5-44
+MERGED from [com.google.firebase:firebase-installations-interop:17.1.1] C:\Users\oscar\.gradle\caches\transforms-3\f77517378cba105874f5bdd39375ef10\transformed\firebase-installations-interop-17.1.1\AndroidManifest.xml:17:5-44
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\oscar\.gradle\caches\transforms-3\760d050d2a602ea4a2d79d2b58e0eedd\transformed\play-services-tasks-18.2.0\AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\oscar\.gradle\caches\transforms-3\760d050d2a602ea4a2d79d2b58e0eedd\transformed\play-services-tasks-18.2.0\AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] C:\Users\oscar\.gradle\caches\transforms-3\e9bccb9e92e9056dbca6a6166de9df3d\transformed\play-services-ads-identifier-18.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] C:\Users\oscar\.gradle\caches\transforms-3\e9bccb9e92e9056dbca6a6166de9df3d\transformed\play-services-ads-identifier-18.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\0923c30159819950e27afe67bfe8adcb\transformed\play-services-measurement-sdk-api-22.1.2\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\0923c30159819950e27afe67bfe8adcb\transformed\play-services-measurement-sdk-api-22.1.2\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-base:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\d1a78c9ed50981f5bcf03c4c86461415\transformed\play-services-measurement-base-22.1.2\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-measurement-base:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\d1a78c9ed50981f5bcf03c4c86461415\transformed\play-services-measurement-base-22.1.2\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-measurement-connector:19.0.0] C:\Users\oscar\.gradle\caches\transforms-3\c92739ecf8ce29521df1da3efd0e5f71\transformed\firebase-measurement-connector-19.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.firebase:firebase-measurement-connector:19.0.0] C:\Users\oscar\.gradle\caches\transforms-3\c92739ecf8ce29521df1da3efd0e5f71\transformed\firebase-measurement-connector-19.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\oscar\.gradle\caches\transforms-3\f98422aac135ffb0147846d518093662\transformed\play-services-basement-18.4.0\AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\oscar\.gradle\caches\transforms-3\f98422aac135ffb0147846d518093662\transformed\play-services-basement-18.4.0\AndroidManifest.xml:3:5-44
+MERGED from [androidx.fragment:fragment:1.3.6] C:\Users\oscar\.gradle\caches\transforms-3\30c1bc30e1c470dddf03e6bfa103dd30\transformed\fragment-1.3.6\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.3.6] C:\Users\oscar\.gradle\caches\transforms-3\30c1bc30e1c470dddf03e6bfa103dd30\transformed\fragment-1.3.6\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.8.2] C:\Users\oscar\.gradle\caches\transforms-3\3c18840725a77258e82d6896f3f0f922\transformed\activity-1.8.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.2] C:\Users\oscar\.gradle\caches\transforms-3\3c18840725a77258e82d6896f3f0f922\transformed\activity-1.8.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-ktx:1.12.0] C:\Users\oscar\.gradle\caches\transforms-3\1f70acc0f3f4e7cdb2470ae4ae11af73\transformed\core-ktx-1.12.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.12.0] C:\Users\oscar\.gradle\caches\transforms-3\1f70acc0f3f4e7cdb2470ae4ae11af73\transformed\core-ktx-1.12.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\oscar\.gradle\caches\transforms-3\dce14cd98f33ed82f4a644a3d7250039\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\oscar\.gradle\caches\transforms-3\dce14cd98f33ed82f4a644a3d7250039\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\oscar\.gradle\caches\transforms-3\c5a0cf7cada29ed61bbe3b1fdbc48a4c\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\oscar\.gradle\caches\transforms-3\c5a0cf7cada29ed61bbe3b1fdbc48a4c\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.2.0] C:\Users\oscar\.gradle\caches\transforms-3\ced5b4b4ad72487e9cfbbee04d5efd4d\transformed\transition-1.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.2.0] C:\Users\oscar\.gradle\caches\transforms-3\ced5b4b4ad72487e9cfbbee04d5efd4d\transformed\transition-1.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\oscar\.gradle\caches\transforms-3\cf7ac52900a9abb602f32385972a70da\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\oscar\.gradle\caches\transforms-3\cf7ac52900a9abb602f32385972a70da\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\oscar\.gradle\caches\transforms-3\b27c736b25fe8104d7b3826f5c2ffeac\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\oscar\.gradle\caches\transforms-3\b27c736b25fe8104d7b3826f5c2ffeac\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.browser:browser:1.4.0] C:\Users\oscar\.gradle\caches\transforms-3\d56cd13132dc9045216614b9101a4877\transformed\browser-1.4.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.browser:browser:1.4.0] C:\Users\oscar\.gradle\caches\transforms-3\d56cd13132dc9045216614b9101a4877\transformed\browser-1.4.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\oscar\.gradle\caches\transforms-3\57696f5a9937fdfebc2e1e08068e27c1\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\oscar\.gradle\caches\transforms-3\57696f5a9937fdfebc2e1e08068e27c1\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\oscar\.gradle\caches\transforms-3\2629590b8393d58afa1fca0bb1127eed\transformed\recyclerview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\oscar\.gradle\caches\transforms-3\2629590b8393d58afa1fca0bb1127eed\transformed\recyclerview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\oscar\.gradle\caches\transforms-3\74156f235b5177925517a64440322f4d\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\oscar\.gradle\caches\transforms-3\74156f235b5177925517a64440322f4d\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.12.0] C:\Users\oscar\.gradle\caches\transforms-3\9bcbeb43b6897b109dbbd65ec6d4b6f4\transformed\core-1.12.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.12.0] C:\Users\oscar\.gradle\caches\transforms-3\9bcbeb43b6897b109dbbd65ec6d4b6f4\transformed\core-1.12.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\oscar\.gradle\caches\transforms-3\e4730e8eac8b00ca278c89c225476fe9\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\oscar\.gradle\caches\transforms-3\e4730e8eac8b00ca278c89c225476fe9\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\oscar\.gradle\caches\transforms-3\d710ec95acf30f0b49fcf48d4ae57e38\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\oscar\.gradle\caches\transforms-3\d710ec95acf30f0b49fcf48d4ae57e38\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\oscar\.gradle\caches\transforms-3\40341d6a25570b090d6299551a17f140\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\oscar\.gradle\caches\transforms-3\40341d6a25570b090d6299551a17f140\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\oscar\.gradle\caches\transforms-3\148beae52568cee0d1c73577812ebf6a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\oscar\.gradle\caches\transforms-3\148beae52568cee0d1c73577812ebf6a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\oscar\.gradle\caches\transforms-3\104345d9ad88faa422b9536bf50f6847\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\oscar\.gradle\caches\transforms-3\104345d9ad88faa422b9536bf50f6847\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\oscar\.gradle\caches\transforms-3\f7030f959d4187f140025cdbf31ab4b4\transformed\tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\oscar\.gradle\caches\transforms-3\f7030f959d4187f140025cdbf31ab4b4\transformed\tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\oscar\.gradle\caches\transforms-3\676ba1633ae677c3ded10d3e55dcab71\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\oscar\.gradle\caches\transforms-3\676ba1633ae677c3ded10d3e55dcab71\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.github.bumptech.glide:gifdecoder:4.16.0] C:\Users\oscar\.gradle\caches\transforms-3\8a2fdd61dd4a5a5c7cc761e183362944\transformed\gifdecoder-4.16.0\AndroidManifest.xml:5:5-7:41
+MERGED from [com.github.bumptech.glide:gifdecoder:4.16.0] C:\Users\oscar\.gradle\caches\transforms-3\8a2fdd61dd4a5a5c7cc761e183362944\transformed\gifdecoder-4.16.0\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.exifinterface:exifinterface:1.3.6] C:\Users\oscar\.gradle\caches\transforms-3\6e9c3fa6681884e045cd115c3ca70708\transformed\exifinterface-1.3.6\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.exifinterface:exifinterface:1.3.6] C:\Users\oscar\.gradle\caches\transforms-3\6e9c3fa6681884e045cd115c3ca70708\transformed\exifinterface-1.3.6\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\oscar\.gradle\caches\transforms-3\e82f1c0cf141e19db8706b59c8f7a8ab\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\oscar\.gradle\caches\transforms-3\e82f1c0cf141e19db8706b59c8f7a8ab\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.firebase:firebase-components:18.0.0] C:\Users\oscar\.gradle\caches\transforms-3\98ac5f670b44d460ccb87166c21b2dbb\transformed\firebase-components-18.0.0\AndroidManifest.xml:18:5-44
+MERGED from [com.google.firebase:firebase-components:18.0.0] C:\Users\oscar\.gradle\caches\transforms-3\98ac5f670b44d460ccb87166c21b2dbb\transformed\firebase-components-18.0.0\AndroidManifest.xml:18:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\oscar\.gradle\caches\transforms-3\b34f9a62de7c47fc8290c4e701358c93\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\oscar\.gradle\caches\transforms-3\b34f9a62de7c47fc8290c4e701358c93\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\oscar\.gradle\caches\transforms-3\12672e662fae22892a8010f7d7df5049\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\oscar\.gradle\caches\transforms-3\12672e662fae22892a8010f7d7df5049\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\oscar\.gradle\caches\transforms-3\5060dd44744c3f073410818b70f24d45\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\oscar\.gradle\caches\transforms-3\5060dd44744c3f073410818b70f24d45\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] C:\Users\oscar\.gradle\caches\transforms-3\64dab0e1d6f9b6735522ac76f8b6b359\transformed\annotation-experimental-1.3.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] C:\Users\oscar\.gradle\caches\transforms-3\64dab0e1d6f9b6735522ac76f8b6b359\transformed\annotation-experimental-1.3.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.libraries.identity.googleid:googleid:1.1.0] C:\Users\oscar\.gradle\caches\transforms-3\6cbc1fab4c2186088bad28f290189f6e\transformed\googleid-1.1.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.libraries.identity.googleid:googleid:1.1.0] C:\Users\oscar\.gradle\caches\transforms-3\6cbc1fab4c2186088bad28f290189f6e\transformed\googleid-1.1.0\AndroidManifest.xml:5:5-44
+MERGED from [io.grpc:grpc-android:1.62.2] C:\Users\oscar\.gradle\caches\transforms-3\690cbed968f0cee5b918dc0bed28a02b\transformed\grpc-android-1.62.2\AndroidManifest.xml:5:5-44
+MERGED from [io.grpc:grpc-android:1.62.2] C:\Users\oscar\.gradle\caches\transforms-3\690cbed968f0cee5b918dc0bed28a02b\transformed\grpc-android-1.62.2\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:protolite-well-known-types:18.0.0] C:\Users\oscar\.gradle\caches\transforms-3\5f4050fb9dba2feabe92d8be05c5f44e\transformed\protolite-well-known-types-18.0.0\AndroidManifest.xml:7:5-9:41
+MERGED from [com.google.firebase:protolite-well-known-types:18.0.0] C:\Users\oscar\.gradle\caches\transforms-3\5f4050fb9dba2feabe92d8be05c5f44e\transformed\protolite-well-known-types-18.0.0\AndroidManifest.xml:7:5-9:41
+MERGED from [com.google.android.play:core-common:2.0.3] C:\Users\oscar\.gradle\caches\transforms-3\98945492e03663d1a7ac65879ff9efcf\transformed\core-common-2.0.3\AndroidManifest.xml:7:5-9:41
+MERGED from [com.google.android.play:core-common:2.0.3] C:\Users\oscar\.gradle\caches\transforms-3\98945492e03663d1a7ac65879ff9efcf\transformed\core-common-2.0.3\AndroidManifest.xml:7:5-9:41
+	tools:overrideLibrary
+		ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\oscar\.gradle\caches\transforms-3\a3b4cfc7a5521afcf48950e93ebcb339\transformed\firebase-auth-23.1.0\AndroidManifest.xml:23:9-148
+	android:targetSdkVersion
+		INJECTED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from C:\Users\oscar\OneDrive\Escritorio\Sistemas Operativo Steam OS\app\src\main\AndroidManifest.xml
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\oscar\.gradle\caches\transforms-3\a3b4cfc7a5521afcf48950e93ebcb339\transformed\firebase-auth-23.1.0\AndroidManifest.xml:26:5-79
+MERGED from [com.google.firebase:firebase-firestore:25.1.1] C:\Users\oscar\.gradle\caches\transforms-3\c41a8e5025fc41e913d5b3e2f4eaf0a0\transformed\firebase-firestore-25.1.1\AndroidManifest.xml:10:5-79
+MERGED from [com.google.firebase:firebase-firestore:25.1.1] C:\Users\oscar\.gradle\caches\transforms-3\c41a8e5025fc41e913d5b3e2f4eaf0a0\transformed\firebase-firestore-25.1.1\AndroidManifest.xml:10:5-79
+MERGED from [com.google.android.gms:play-services-measurement:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\b05958309c7fb221798a5504c0421e44\transformed\play-services-measurement-22.1.2\AndroidManifest.xml:24:5-79
+MERGED from [com.google.android.gms:play-services-measurement:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\b05958309c7fb221798a5504c0421e44\transformed\play-services-measurement-22.1.2\AndroidManifest.xml:24:5-79
+MERGED from [com.google.android.gms:play-services-measurement-api:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\124feb3b61e8f8e2fd2d26514ed74d85\transformed\play-services-measurement-api-22.1.2\AndroidManifest.xml:23:5-79
+MERGED from [com.google.android.gms:play-services-measurement-api:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\124feb3b61e8f8e2fd2d26514ed74d85\transformed\play-services-measurement-api-22.1.2\AndroidManifest.xml:23:5-79
+MERGED from [com.google.firebase:firebase-storage:21.0.1] C:\Users\oscar\.gradle\caches\transforms-3\d687fcd3332a08e953796974656aa642\transformed\firebase-storage-21.0.1\AndroidManifest.xml:23:5-79
+MERGED from [com.google.firebase:firebase-storage:21.0.1] C:\Users\oscar\.gradle\caches\transforms-3\d687fcd3332a08e953796974656aa642\transformed\firebase-storage-21.0.1\AndroidManifest.xml:23:5-79
+MERGED from [com.google.android.recaptcha:recaptcha:18.5.1] C:\Users\oscar\.gradle\caches\transforms-3\a8ca9418e9304c2b4c8757b2a0285a3e\transformed\recaptcha-18.5.1\AndroidManifest.xml:8:5-79
+MERGED from [com.google.android.recaptcha:recaptcha:18.5.1] C:\Users\oscar\.gradle\caches\transforms-3\a8ca9418e9304c2b4c8757b2a0285a3e\transformed\recaptcha-18.5.1\AndroidManifest.xml:8:5-79
+MERGED from [com.google.firebase:firebase-installations:18.0.0] C:\Users\oscar\.gradle\caches\transforms-3\3134768fa07a690fce8a5ba09eb6d831\transformed\firebase-installations-18.0.0\AndroidManifest.xml:7:5-79
+MERGED from [com.google.firebase:firebase-installations:18.0.0] C:\Users\oscar\.gradle\caches\transforms-3\3134768fa07a690fce8a5ba09eb6d831\transformed\firebase-installations-18.0.0\AndroidManifest.xml:7:5-79
+MERGED from [com.google.android.gms:play-services-measurement-impl:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\2f192f0b94909914cfd087be6e1a2675\transformed\play-services-measurement-impl-22.1.2\AndroidManifest.xml:24:5-79
+MERGED from [com.google.android.gms:play-services-measurement-impl:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\2f192f0b94909914cfd087be6e1a2675\transformed\play-services-measurement-impl-22.1.2\AndroidManifest.xml:24:5-79
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\0923c30159819950e27afe67bfe8adcb\transformed\play-services-measurement-sdk-api-22.1.2\AndroidManifest.xml:24:5-79
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\0923c30159819950e27afe67bfe8adcb\transformed\play-services-measurement-sdk-api-22.1.2\AndroidManifest.xml:24:5-79
+MERGED from [io.grpc:grpc-android:1.62.2] C:\Users\oscar\.gradle\caches\transforms-3\690cbed968f0cee5b918dc0bed28a02b\transformed\grpc-android-1.62.2\AndroidManifest.xml:7:5-79
+MERGED from [io.grpc:grpc-android:1.62.2] C:\Users\oscar\.gradle\caches\transforms-3\690cbed968f0cee5b918dc0bed28a02b\transformed\grpc-android-1.62.2\AndroidManifest.xml:7:5-79
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\oscar\.gradle\caches\transforms-3\a3b4cfc7a5521afcf48950e93ebcb339\transformed\firebase-auth-23.1.0\AndroidManifest.xml:26:22-76
+activity#com.google.firebase.auth.internal.GenericIdpActivity
+ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\oscar\.gradle\caches\transforms-3\a3b4cfc7a5521afcf48950e93ebcb339\transformed\firebase-auth-23.1.0\AndroidManifest.xml:29:9-46:20
+	android:excludeFromRecents
+		ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\oscar\.gradle\caches\transforms-3\a3b4cfc7a5521afcf48950e93ebcb339\transformed\firebase-auth-23.1.0\AndroidManifest.xml:31:13-46
+	android:launchMode
+		ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\oscar\.gradle\caches\transforms-3\a3b4cfc7a5521afcf48950e93ebcb339\transformed\firebase-auth-23.1.0\AndroidManifest.xml:33:13-44
+	android:exported
+		ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\oscar\.gradle\caches\transforms-3\a3b4cfc7a5521afcf48950e93ebcb339\transformed\firebase-auth-23.1.0\AndroidManifest.xml:32:13-36
+	android:theme
+		ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\oscar\.gradle\caches\transforms-3\a3b4cfc7a5521afcf48950e93ebcb339\transformed\firebase-auth-23.1.0\AndroidManifest.xml:34:13-72
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\oscar\.gradle\caches\transforms-3\a3b4cfc7a5521afcf48950e93ebcb339\transformed\firebase-auth-23.1.0\AndroidManifest.xml:30:13-80
+intent-filter#action:name:android.intent.action.VIEW+category:name:android.intent.category.BROWSABLE+category:name:android.intent.category.DEFAULT+data:host:firebase.auth+data:path:/+data:scheme:genericidp
+ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\oscar\.gradle\caches\transforms-3\a3b4cfc7a5521afcf48950e93ebcb339\transformed\firebase-auth-23.1.0\AndroidManifest.xml:35:13-45:29
+action#android.intent.action.VIEW
+ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\oscar\.gradle\caches\transforms-3\a3b4cfc7a5521afcf48950e93ebcb339\transformed\firebase-auth-23.1.0\AndroidManifest.xml:36:17-69
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\oscar\.gradle\caches\transforms-3\a3b4cfc7a5521afcf48950e93ebcb339\transformed\firebase-auth-23.1.0\AndroidManifest.xml:36:25-66
+category#android.intent.category.DEFAULT
+ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\oscar\.gradle\caches\transforms-3\a3b4cfc7a5521afcf48950e93ebcb339\transformed\firebase-auth-23.1.0\AndroidManifest.xml:38:17-76
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\oscar\.gradle\caches\transforms-3\a3b4cfc7a5521afcf48950e93ebcb339\transformed\firebase-auth-23.1.0\AndroidManifest.xml:38:27-73
+category#android.intent.category.BROWSABLE
+ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\oscar\.gradle\caches\transforms-3\a3b4cfc7a5521afcf48950e93ebcb339\transformed\firebase-auth-23.1.0\AndroidManifest.xml:39:17-78
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\oscar\.gradle\caches\transforms-3\a3b4cfc7a5521afcf48950e93ebcb339\transformed\firebase-auth-23.1.0\AndroidManifest.xml:39:27-75
+data
+ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\oscar\.gradle\caches\transforms-3\a3b4cfc7a5521afcf48950e93ebcb339\transformed\firebase-auth-23.1.0\AndroidManifest.xml:41:17-44:51
+	android:path
+		ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\oscar\.gradle\caches\transforms-3\a3b4cfc7a5521afcf48950e93ebcb339\transformed\firebase-auth-23.1.0\AndroidManifest.xml:43:21-37
+	android:host
+		ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\oscar\.gradle\caches\transforms-3\a3b4cfc7a5521afcf48950e93ebcb339\transformed\firebase-auth-23.1.0\AndroidManifest.xml:42:21-49
+	android:scheme
+		ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\oscar\.gradle\caches\transforms-3\a3b4cfc7a5521afcf48950e93ebcb339\transformed\firebase-auth-23.1.0\AndroidManifest.xml:44:21-48
+activity#com.google.firebase.auth.internal.RecaptchaActivity
+ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\oscar\.gradle\caches\transforms-3\a3b4cfc7a5521afcf48950e93ebcb339\transformed\firebase-auth-23.1.0\AndroidManifest.xml:47:9-64:20
+	android:excludeFromRecents
+		ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\oscar\.gradle\caches\transforms-3\a3b4cfc7a5521afcf48950e93ebcb339\transformed\firebase-auth-23.1.0\AndroidManifest.xml:49:13-46
+	android:launchMode
+		ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\oscar\.gradle\caches\transforms-3\a3b4cfc7a5521afcf48950e93ebcb339\transformed\firebase-auth-23.1.0\AndroidManifest.xml:51:13-44
+	android:exported
+		ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\oscar\.gradle\caches\transforms-3\a3b4cfc7a5521afcf48950e93ebcb339\transformed\firebase-auth-23.1.0\AndroidManifest.xml:50:13-36
+	android:theme
+		ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\oscar\.gradle\caches\transforms-3\a3b4cfc7a5521afcf48950e93ebcb339\transformed\firebase-auth-23.1.0\AndroidManifest.xml:52:13-72
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\oscar\.gradle\caches\transforms-3\a3b4cfc7a5521afcf48950e93ebcb339\transformed\firebase-auth-23.1.0\AndroidManifest.xml:48:13-79
+intent-filter#action:name:android.intent.action.VIEW+category:name:android.intent.category.BROWSABLE+category:name:android.intent.category.DEFAULT+data:host:firebase.auth+data:path:/+data:scheme:recaptcha
+ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\oscar\.gradle\caches\transforms-3\a3b4cfc7a5521afcf48950e93ebcb339\transformed\firebase-auth-23.1.0\AndroidManifest.xml:53:13-63:29
+service#com.google.firebase.components.ComponentDiscoveryService
+ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\oscar\.gradle\caches\transforms-3\a3b4cfc7a5521afcf48950e93ebcb339\transformed\firebase-auth-23.1.0\AndroidManifest.xml:66:9-72:19
+MERGED from [com.google.firebase:firebase-firestore:25.1.1] C:\Users\oscar\.gradle\caches\transforms-3\c41a8e5025fc41e913d5b3e2f4eaf0a0\transformed\firebase-firestore-25.1.1\AndroidManifest.xml:14:9-23:19
+MERGED from [com.google.firebase:firebase-firestore:25.1.1] C:\Users\oscar\.gradle\caches\transforms-3\c41a8e5025fc41e913d5b3e2f4eaf0a0\transformed\firebase-firestore-25.1.1\AndroidManifest.xml:14:9-23:19
+MERGED from [com.google.android.gms:play-services-measurement-api:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\124feb3b61e8f8e2fd2d26514ed74d85\transformed\play-services-measurement-api-22.1.2\AndroidManifest.xml:34:9-40:19
+MERGED from [com.google.android.gms:play-services-measurement-api:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\124feb3b61e8f8e2fd2d26514ed74d85\transformed\play-services-measurement-api-22.1.2\AndroidManifest.xml:34:9-40:19
+MERGED from [com.google.firebase:firebase-storage:21.0.1] C:\Users\oscar\.gradle\caches\transforms-3\d687fcd3332a08e953796974656aa642\transformed\firebase-storage-21.0.1\AndroidManifest.xml:27:9-36:19
+MERGED from [com.google.firebase:firebase-storage:21.0.1] C:\Users\oscar\.gradle\caches\transforms-3\d687fcd3332a08e953796974656aa642\transformed\firebase-storage-21.0.1\AndroidManifest.xml:27:9-36:19
+MERGED from [com.google.firebase:firebase-appcheck:18.0.0] C:\Users\oscar\.gradle\caches\transforms-3\cffb289529d4f62748c61250c03720bd\transformed\firebase-appcheck-18.0.0\AndroidManifest.xml:22:9-31:19
+MERGED from [com.google.firebase:firebase-appcheck:18.0.0] C:\Users\oscar\.gradle\caches\transforms-3\cffb289529d4f62748c61250c03720bd\transformed\firebase-appcheck-18.0.0\AndroidManifest.xml:22:9-31:19
+MERGED from [com.google.firebase:firebase-installations:18.0.0] C:\Users\oscar\.gradle\caches\transforms-3\3134768fa07a690fce8a5ba09eb6d831\transformed\firebase-installations-18.0.0\AndroidManifest.xml:12:9-21:19
+MERGED from [com.google.firebase:firebase-installations:18.0.0] C:\Users\oscar\.gradle\caches\transforms-3\3134768fa07a690fce8a5ba09eb6d831\transformed\firebase-installations-18.0.0\AndroidManifest.xml:12:9-21:19
+MERGED from [com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\oscar\.gradle\caches\transforms-3\aa784b87dba5146b229a153d2e318299\transformed\firebase-common-ktx-21.0.0\AndroidManifest.xml:9:9-15:19
+MERGED from [com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\oscar\.gradle\caches\transforms-3\aa784b87dba5146b229a153d2e318299\transformed\firebase-common-ktx-21.0.0\AndroidManifest.xml:9:9-15:19
+MERGED from [com.google.firebase:firebase-common:21.0.0] C:\Users\oscar\.gradle\caches\transforms-3\4a06dc59b16f8bd03fb376126ed679e0\transformed\firebase-common-21.0.0\AndroidManifest.xml:30:9-38:19
+MERGED from [com.google.firebase:firebase-common:21.0.0] C:\Users\oscar\.gradle\caches\transforms-3\4a06dc59b16f8bd03fb376126ed679e0\transformed\firebase-common-21.0.0\AndroidManifest.xml:30:9-38:19
+	android:exported
+		ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\oscar\.gradle\caches\transforms-3\a3b4cfc7a5521afcf48950e93ebcb339\transformed\firebase-auth-23.1.0\AndroidManifest.xml:68:13-37
+	tools:targetApi
+		ADDED from [com.google.firebase:firebase-common:21.0.0] C:\Users\oscar\.gradle\caches\transforms-3\4a06dc59b16f8bd03fb376126ed679e0\transformed\firebase-common-21.0.0\AndroidManifest.xml:34:13-32
+	android:directBootAware
+		ADDED from [com.google.firebase:firebase-common:21.0.0] C:\Users\oscar\.gradle\caches\transforms-3\4a06dc59b16f8bd03fb376126ed679e0\transformed\firebase-common-21.0.0\AndroidManifest.xml:32:13-43
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\oscar\.gradle\caches\transforms-3\a3b4cfc7a5521afcf48950e93ebcb339\transformed\firebase-auth-23.1.0\AndroidManifest.xml:67:13-84
+meta-data#com.google.firebase.components:com.google.firebase.auth.FirebaseAuthRegistrar
+ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\oscar\.gradle\caches\transforms-3\a3b4cfc7a5521afcf48950e93ebcb339\transformed\firebase-auth-23.1.0\AndroidManifest.xml:69:13-71:85
+	android:value
+		ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\oscar\.gradle\caches\transforms-3\a3b4cfc7a5521afcf48950e93ebcb339\transformed\firebase-auth-23.1.0\AndroidManifest.xml:71:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\oscar\.gradle\caches\transforms-3\a3b4cfc7a5521afcf48950e93ebcb339\transformed\firebase-auth-23.1.0\AndroidManifest.xml:70:17-109
+meta-data#com.google.firebase.components:com.google.firebase.firestore.FirebaseFirestoreKtxRegistrar
+ADDED from [com.google.firebase:firebase-firestore:25.1.1] C:\Users\oscar\.gradle\caches\transforms-3\c41a8e5025fc41e913d5b3e2f4eaf0a0\transformed\firebase-firestore-25.1.1\AndroidManifest.xml:17:13-19:85
+	android:value
+		ADDED from [com.google.firebase:firebase-firestore:25.1.1] C:\Users\oscar\.gradle\caches\transforms-3\c41a8e5025fc41e913d5b3e2f4eaf0a0\transformed\firebase-firestore-25.1.1\AndroidManifest.xml:19:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-firestore:25.1.1] C:\Users\oscar\.gradle\caches\transforms-3\c41a8e5025fc41e913d5b3e2f4eaf0a0\transformed\firebase-firestore-25.1.1\AndroidManifest.xml:18:17-122
+meta-data#com.google.firebase.components:com.google.firebase.firestore.FirestoreRegistrar
+ADDED from [com.google.firebase:firebase-firestore:25.1.1] C:\Users\oscar\.gradle\caches\transforms-3\c41a8e5025fc41e913d5b3e2f4eaf0a0\transformed\firebase-firestore-25.1.1\AndroidManifest.xml:20:13-22:85
+	android:value
+		ADDED from [com.google.firebase:firebase-firestore:25.1.1] C:\Users\oscar\.gradle\caches\transforms-3\c41a8e5025fc41e913d5b3e2f4eaf0a0\transformed\firebase-firestore-25.1.1\AndroidManifest.xml:22:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-firestore:25.1.1] C:\Users\oscar\.gradle\caches\transforms-3\c41a8e5025fc41e913d5b3e2f4eaf0a0\transformed\firebase-firestore-25.1.1\AndroidManifest.xml:21:17-111
+uses-permission#android.permission.WAKE_LOCK
+ADDED from [com.google.android.gms:play-services-measurement:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\b05958309c7fb221798a5504c0421e44\transformed\play-services-measurement-22.1.2\AndroidManifest.xml:25:5-68
+MERGED from [com.google.android.gms:play-services-measurement-api:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\124feb3b61e8f8e2fd2d26514ed74d85\transformed\play-services-measurement-api-22.1.2\AndroidManifest.xml:24:5-68
+MERGED from [com.google.android.gms:play-services-measurement-api:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\124feb3b61e8f8e2fd2d26514ed74d85\transformed\play-services-measurement-api-22.1.2\AndroidManifest.xml:24:5-68
+MERGED from [com.google.android.gms:play-services-measurement-impl:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\2f192f0b94909914cfd087be6e1a2675\transformed\play-services-measurement-impl-22.1.2\AndroidManifest.xml:25:5-68
+MERGED from [com.google.android.gms:play-services-measurement-impl:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\2f192f0b94909914cfd087be6e1a2675\transformed\play-services-measurement-impl-22.1.2\AndroidManifest.xml:25:5-68
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\0923c30159819950e27afe67bfe8adcb\transformed\play-services-measurement-sdk-api-22.1.2\AndroidManifest.xml:25:5-68
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\0923c30159819950e27afe67bfe8adcb\transformed\play-services-measurement-sdk-api-22.1.2\AndroidManifest.xml:25:5-68
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\b05958309c7fb221798a5504c0421e44\transformed\play-services-measurement-22.1.2\AndroidManifest.xml:25:22-65
+uses-permission#com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE
+ADDED from [com.google.android.gms:play-services-measurement:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\b05958309c7fb221798a5504c0421e44\transformed\play-services-measurement-22.1.2\AndroidManifest.xml:26:5-110
+MERGED from [com.google.android.gms:play-services-measurement-impl:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\2f192f0b94909914cfd087be6e1a2675\transformed\play-services-measurement-impl-22.1.2\AndroidManifest.xml:26:5-110
+MERGED from [com.google.android.gms:play-services-measurement-impl:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\2f192f0b94909914cfd087be6e1a2675\transformed\play-services-measurement-impl-22.1.2\AndroidManifest.xml:26:5-110
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\b05958309c7fb221798a5504c0421e44\transformed\play-services-measurement-22.1.2\AndroidManifest.xml:26:22-107
+receiver#com.google.android.gms.measurement.AppMeasurementReceiver
+ADDED from [com.google.android.gms:play-services-measurement:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\b05958309c7fb221798a5504c0421e44\transformed\play-services-measurement-22.1.2\AndroidManifest.xml:29:9-33:20
+	android:enabled
+		ADDED from [com.google.android.gms:play-services-measurement:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\b05958309c7fb221798a5504c0421e44\transformed\play-services-measurement-22.1.2\AndroidManifest.xml:31:13-35
+	android:exported
+		ADDED from [com.google.android.gms:play-services-measurement:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\b05958309c7fb221798a5504c0421e44\transformed\play-services-measurement-22.1.2\AndroidManifest.xml:32:13-37
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\b05958309c7fb221798a5504c0421e44\transformed\play-services-measurement-22.1.2\AndroidManifest.xml:30:13-85
+service#com.google.android.gms.measurement.AppMeasurementService
+ADDED from [com.google.android.gms:play-services-measurement:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\b05958309c7fb221798a5504c0421e44\transformed\play-services-measurement-22.1.2\AndroidManifest.xml:35:9-38:40
+	android:enabled
+		ADDED from [com.google.android.gms:play-services-measurement:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\b05958309c7fb221798a5504c0421e44\transformed\play-services-measurement-22.1.2\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [com.google.android.gms:play-services-measurement:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\b05958309c7fb221798a5504c0421e44\transformed\play-services-measurement-22.1.2\AndroidManifest.xml:38:13-37
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\b05958309c7fb221798a5504c0421e44\transformed\play-services-measurement-22.1.2\AndroidManifest.xml:36:13-84
+service#com.google.android.gms.measurement.AppMeasurementJobService
+ADDED from [com.google.android.gms:play-services-measurement:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\b05958309c7fb221798a5504c0421e44\transformed\play-services-measurement-22.1.2\AndroidManifest.xml:39:9-43:72
+	android:enabled
+		ADDED from [com.google.android.gms:play-services-measurement:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\b05958309c7fb221798a5504c0421e44\transformed\play-services-measurement-22.1.2\AndroidManifest.xml:41:13-35
+	android:exported
+		ADDED from [com.google.android.gms:play-services-measurement:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\b05958309c7fb221798a5504c0421e44\transformed\play-services-measurement-22.1.2\AndroidManifest.xml:42:13-37
+	android:permission
+		ADDED from [com.google.android.gms:play-services-measurement:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\b05958309c7fb221798a5504c0421e44\transformed\play-services-measurement-22.1.2\AndroidManifest.xml:43:13-69
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\b05958309c7fb221798a5504c0421e44\transformed\play-services-measurement-22.1.2\AndroidManifest.xml:40:13-87
+uses-permission#com.google.android.gms.permission.AD_ID
+ADDED from [com.google.android.gms:play-services-measurement-api:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\124feb3b61e8f8e2fd2d26514ed74d85\transformed\play-services-measurement-api-22.1.2\AndroidManifest.xml:25:5-79
+MERGED from [com.google.android.gms:play-services-measurement-impl:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\2f192f0b94909914cfd087be6e1a2675\transformed\play-services-measurement-impl-22.1.2\AndroidManifest.xml:27:5-79
+MERGED from [com.google.android.gms:play-services-measurement-impl:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\2f192f0b94909914cfd087be6e1a2675\transformed\play-services-measurement-impl-22.1.2\AndroidManifest.xml:27:5-79
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] C:\Users\oscar\.gradle\caches\transforms-3\e9bccb9e92e9056dbca6a6166de9df3d\transformed\play-services-ads-identifier-18.0.0\AndroidManifest.xml:23:5-79
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] C:\Users\oscar\.gradle\caches\transforms-3\e9bccb9e92e9056dbca6a6166de9df3d\transformed\play-services-ads-identifier-18.0.0\AndroidManifest.xml:23:5-79
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\0923c30159819950e27afe67bfe8adcb\transformed\play-services-measurement-sdk-api-22.1.2\AndroidManifest.xml:26:5-79
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\0923c30159819950e27afe67bfe8adcb\transformed\play-services-measurement-sdk-api-22.1.2\AndroidManifest.xml:26:5-79
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement-api:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\124feb3b61e8f8e2fd2d26514ed74d85\transformed\play-services-measurement-api-22.1.2\AndroidManifest.xml:25:22-76
+uses-permission#android.permission.ACCESS_ADSERVICES_ATTRIBUTION
+ADDED from [com.google.android.gms:play-services-measurement-api:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\124feb3b61e8f8e2fd2d26514ed74d85\transformed\play-services-measurement-api-22.1.2\AndroidManifest.xml:26:5-88
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\0923c30159819950e27afe67bfe8adcb\transformed\play-services-measurement-sdk-api-22.1.2\AndroidManifest.xml:27:5-88
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\0923c30159819950e27afe67bfe8adcb\transformed\play-services-measurement-sdk-api-22.1.2\AndroidManifest.xml:27:5-88
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement-api:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\124feb3b61e8f8e2fd2d26514ed74d85\transformed\play-services-measurement-api-22.1.2\AndroidManifest.xml:26:22-85
+uses-permission#android.permission.ACCESS_ADSERVICES_AD_ID
+ADDED from [com.google.android.gms:play-services-measurement-api:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\124feb3b61e8f8e2fd2d26514ed74d85\transformed\play-services-measurement-api-22.1.2\AndroidManifest.xml:27:5-82
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\0923c30159819950e27afe67bfe8adcb\transformed\play-services-measurement-sdk-api-22.1.2\AndroidManifest.xml:28:5-82
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\0923c30159819950e27afe67bfe8adcb\transformed\play-services-measurement-sdk-api-22.1.2\AndroidManifest.xml:28:5-82
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement-api:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\124feb3b61e8f8e2fd2d26514ed74d85\transformed\play-services-measurement-api-22.1.2\AndroidManifest.xml:27:22-79
+property
+ADDED from [com.google.android.gms:play-services-measurement-api:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\124feb3b61e8f8e2fd2d26514ed74d85\transformed\play-services-measurement-api-22.1.2\AndroidManifest.xml:30:9-32:61
+	android:resource
+		ADDED from [com.google.android.gms:play-services-measurement-api:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\124feb3b61e8f8e2fd2d26514ed74d85\transformed\play-services-measurement-api-22.1.2\AndroidManifest.xml:32:13-58
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement-api:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\124feb3b61e8f8e2fd2d26514ed74d85\transformed\play-services-measurement-api-22.1.2\AndroidManifest.xml:31:13-65
+meta-data#com.google.firebase.components:com.google.firebase.analytics.connector.internal.AnalyticsConnectorRegistrar
+ADDED from [com.google.android.gms:play-services-measurement-api:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\124feb3b61e8f8e2fd2d26514ed74d85\transformed\play-services-measurement-api-22.1.2\AndroidManifest.xml:37:13-39:85
+	android:value
+		ADDED from [com.google.android.gms:play-services-measurement-api:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\124feb3b61e8f8e2fd2d26514ed74d85\transformed\play-services-measurement-api-22.1.2\AndroidManifest.xml:39:17-82
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement-api:22.1.2] C:\Users\oscar\.gradle\caches\transforms-3\124feb3b61e8f8e2fd2d26514ed74d85\transformed\play-services-measurement-api-22.1.2\AndroidManifest.xml:38:17-139
+service#androidx.credentials.playservices.CredentialProviderMetadataHolder
+ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\oscar\.gradle\caches\transforms-3\7fedbd2caa2b7249cb1fbb7d703d91d3\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:24:9-32:19
+	android:enabled
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\oscar\.gradle\caches\transforms-3\7fedbd2caa2b7249cb1fbb7d703d91d3\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:26:13-35
+	android:exported
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\oscar\.gradle\caches\transforms-3\7fedbd2caa2b7249cb1fbb7d703d91d3\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:27:13-37
+	tools:ignore
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\oscar\.gradle\caches\transforms-3\7fedbd2caa2b7249cb1fbb7d703d91d3\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:28:13-60
+	android:name
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\oscar\.gradle\caches\transforms-3\7fedbd2caa2b7249cb1fbb7d703d91d3\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:25:13-94
+meta-data#androidx.credentials.CREDENTIAL_PROVIDER_KEY
+ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\oscar\.gradle\caches\transforms-3\7fedbd2caa2b7249cb1fbb7d703d91d3\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:29:13-31:104
+	android:value
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\oscar\.gradle\caches\transforms-3\7fedbd2caa2b7249cb1fbb7d703d91d3\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:31:17-101
+	android:name
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\oscar\.gradle\caches\transforms-3\7fedbd2caa2b7249cb1fbb7d703d91d3\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:30:17-76
+activity#androidx.credentials.playservices.HiddenActivity
+ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\oscar\.gradle\caches\transforms-3\7fedbd2caa2b7249cb1fbb7d703d91d3\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:34:9-41:20
+	android:fitsSystemWindows
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\oscar\.gradle\caches\transforms-3\7fedbd2caa2b7249cb1fbb7d703d91d3\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:39:13-45
+	android:enabled
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\oscar\.gradle\caches\transforms-3\7fedbd2caa2b7249cb1fbb7d703d91d3\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\oscar\.gradle\caches\transforms-3\7fedbd2caa2b7249cb1fbb7d703d91d3\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:38:13-37
+	android:configChanges
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\oscar\.gradle\caches\transforms-3\7fedbd2caa2b7249cb1fbb7d703d91d3\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:36:13-87
+	android:theme
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\oscar\.gradle\caches\transforms-3\7fedbd2caa2b7249cb1fbb7d703d91d3\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:40:13-48
+	android:name
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\oscar\.gradle\caches\transforms-3\7fedbd2caa2b7249cb1fbb7d703d91d3\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:35:13-76
+activity#com.google.android.gms.auth.api.signin.internal.SignInHubActivity
+ADDED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\oscar\.gradle\caches\transforms-3\fe8db4c0b0071c6c60720782e3badfcb\transformed\play-services-auth-20.7.0\AndroidManifest.xml:23:9-27:75
+	android:excludeFromRecents
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\oscar\.gradle\caches\transforms-3\fe8db4c0b0071c6c60720782e3badfcb\transformed\play-services-auth-20.7.0\AndroidManifest.xml:25:13-46
+	android:exported
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\oscar\.gradle\caches\transforms-3\fe8db4c0b0071c6c60720782e3badfcb\transformed\play-services-auth-20.7.0\AndroidManifest.xml:26:13-37
+	android:theme
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\oscar\.gradle\caches\transforms-3\fe8db4c0b0071c6c60720782e3badfcb\transformed\play-services-auth-20.7.0\AndroidManifest.xml:27:13-72
+	android:name
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\oscar\.gradle\caches\transforms-3\fe8db4c0b0071c6c60720782e3badfcb\transformed\play-services-auth-20.7.0\AndroidManifest.xml:24:13-93
+service#com.google.android.gms.auth.api.signin.RevocationBoundService
+ADDED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\oscar\.gradle\caches\transforms-3\fe8db4c0b0071c6c60720782e3badfcb\transformed\play-services-auth-20.7.0\AndroidManifest.xml:33:9-37:51
+	android:exported
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\oscar\.gradle\caches\transforms-3\fe8db4c0b0071c6c60720782e3badfcb\transformed\play-services-auth-20.7.0\AndroidManifest.xml:35:13-36
+	android:visibleToInstantApps
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\oscar\.gradle\caches\transforms-3\fe8db4c0b0071c6c60720782e3badfcb\transformed\play-services-auth-20.7.0\AndroidManifest.xml:37:13-48
+	android:permission
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\oscar\.gradle\caches\transforms-3\fe8db4c0b0071c6c60720782e3badfcb\transformed\play-services-auth-20.7.0\AndroidManifest.xml:36:13-107
+	android:name
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\oscar\.gradle\caches\transforms-3\fe8db4c0b0071c6c60720782e3badfcb\transformed\play-services-auth-20.7.0\AndroidManifest.xml:34:13-89
+meta-data#com.google.firebase.components:com.google.firebase.storage.FirebaseStorageKtxRegistrar
+ADDED from [com.google.firebase:firebase-storage:21.0.1] C:\Users\oscar\.gradle\caches\transforms-3\d687fcd3332a08e953796974656aa642\transformed\firebase-storage-21.0.1\AndroidManifest.xml:30:13-32:85
+	android:value
+		ADDED from [com.google.firebase:firebase-storage:21.0.1] C:\Users\oscar\.gradle\caches\transforms-3\d687fcd3332a08e953796974656aa642\transformed\firebase-storage-21.0.1\AndroidManifest.xml:32:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-storage:21.0.1] C:\Users\oscar\.gradle\caches\transforms-3\d687fcd3332a08e953796974656aa642\transformed\firebase-storage-21.0.1\AndroidManifest.xml:31:17-118
+meta-data#com.google.firebase.components:com.google.firebase.storage.StorageRegistrar
+ADDED from [com.google.firebase:firebase-storage:21.0.1] C:\Users\oscar\.gradle\caches\transforms-3\d687fcd3332a08e953796974656aa642\transformed\firebase-storage-21.0.1\AndroidManifest.xml:33:13-35:85
+	android:value
+		ADDED from [com.google.firebase:firebase-storage:21.0.1] C:\Users\oscar\.gradle\caches\transforms-3\d687fcd3332a08e953796974656aa642\transformed\firebase-storage-21.0.1\AndroidManifest.xml:35:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-storage:21.0.1] C:\Users\oscar\.gradle\caches\transforms-3\d687fcd3332a08e953796974656aa642\transformed\firebase-storage-21.0.1\AndroidManifest.xml:34:17-107
+uses-permission#com.google.android.providers.gsf.permission.READ_GSERVICES
+ADDED from [com.google.android.recaptcha:recaptcha:18.5.1] C:\Users\oscar\.gradle\caches\transforms-3\a8ca9418e9304c2b4c8757b2a0285a3e\transformed\recaptcha-18.5.1\AndroidManifest.xml:9:5-98
+	android:name
+		ADDED from [com.google.android.recaptcha:recaptcha:18.5.1] C:\Users\oscar\.gradle\caches\transforms-3\a8ca9418e9304c2b4c8757b2a0285a3e\transformed\recaptcha-18.5.1\AndroidManifest.xml:9:22-95
+meta-data#com.google.firebase.components:com.google.firebase.appcheck.FirebaseAppCheckKtxRegistrar
+ADDED from [com.google.firebase:firebase-appcheck:18.0.0] C:\Users\oscar\.gradle\caches\transforms-3\cffb289529d4f62748c61250c03720bd\transformed\firebase-appcheck-18.0.0\AndroidManifest.xml:25:13-27:85
+	android:value
+		ADDED from [com.google.firebase:firebase-appcheck:18.0.0] C:\Users\oscar\.gradle\caches\transforms-3\cffb289529d4f62748c61250c03720bd\transformed\firebase-appcheck-18.0.0\AndroidManifest.xml:27:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-appcheck:18.0.0] C:\Users\oscar\.gradle\caches\transforms-3\cffb289529d4f62748c61250c03720bd\transformed\firebase-appcheck-18.0.0\AndroidManifest.xml:26:17-120
+meta-data#com.google.firebase.components:com.google.firebase.appcheck.FirebaseAppCheckRegistrar
+ADDED from [com.google.firebase:firebase-appcheck:18.0.0] C:\Users\oscar\.gradle\caches\transforms-3\cffb289529d4f62748c61250c03720bd\transformed\firebase-appcheck-18.0.0\AndroidManifest.xml:28:13-30:85
+	android:value
+		ADDED from [com.google.firebase:firebase-appcheck:18.0.0] C:\Users\oscar\.gradle\caches\transforms-3\cffb289529d4f62748c61250c03720bd\transformed\firebase-appcheck-18.0.0\AndroidManifest.xml:30:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-appcheck:18.0.0] C:\Users\oscar\.gradle\caches\transforms-3\cffb289529d4f62748c61250c03720bd\transformed\firebase-appcheck-18.0.0\AndroidManifest.xml:29:17-117
+meta-data#com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsKtxRegistrar
+ADDED from [com.google.firebase:firebase-installations:18.0.0] C:\Users\oscar\.gradle\caches\transforms-3\3134768fa07a690fce8a5ba09eb6d831\transformed\firebase-installations-18.0.0\AndroidManifest.xml:15:13-17:85
+	android:value
+		ADDED from [com.google.firebase:firebase-installations:18.0.0] C:\Users\oscar\.gradle\caches\transforms-3\3134768fa07a690fce8a5ba09eb6d831\transformed\firebase-installations-18.0.0\AndroidManifest.xml:17:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-installations:18.0.0] C:\Users\oscar\.gradle\caches\transforms-3\3134768fa07a690fce8a5ba09eb6d831\transformed\firebase-installations-18.0.0\AndroidManifest.xml:16:17-130
+meta-data#com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar
+ADDED from [com.google.firebase:firebase-installations:18.0.0] C:\Users\oscar\.gradle\caches\transforms-3\3134768fa07a690fce8a5ba09eb6d831\transformed\firebase-installations-18.0.0\AndroidManifest.xml:18:13-20:85
+	android:value
+		ADDED from [com.google.firebase:firebase-installations:18.0.0] C:\Users\oscar\.gradle\caches\transforms-3\3134768fa07a690fce8a5ba09eb6d831\transformed\firebase-installations-18.0.0\AndroidManifest.xml:20:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-installations:18.0.0] C:\Users\oscar\.gradle\caches\transforms-3\3134768fa07a690fce8a5ba09eb6d831\transformed\firebase-installations-18.0.0\AndroidManifest.xml:19:17-127
+meta-data#com.google.firebase.components:com.google.firebase.ktx.FirebaseCommonLegacyRegistrar
+ADDED from [com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\oscar\.gradle\caches\transforms-3\aa784b87dba5146b229a153d2e318299\transformed\firebase-common-ktx-21.0.0\AndroidManifest.xml:12:13-14:85
+	android:value
+		ADDED from [com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\oscar\.gradle\caches\transforms-3\aa784b87dba5146b229a153d2e318299\transformed\firebase-common-ktx-21.0.0\AndroidManifest.xml:14:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\oscar\.gradle\caches\transforms-3\aa784b87dba5146b229a153d2e318299\transformed\firebase-common-ktx-21.0.0\AndroidManifest.xml:13:17-116
+provider#com.google.firebase.provider.FirebaseInitProvider
+ADDED from [com.google.firebase:firebase-common:21.0.0] C:\Users\oscar\.gradle\caches\transforms-3\4a06dc59b16f8bd03fb376126ed679e0\transformed\firebase-common-21.0.0\AndroidManifest.xml:23:9-28:39
+	android:authorities
+		ADDED from [com.google.firebase:firebase-common:21.0.0] C:\Users\oscar\.gradle\caches\transforms-3\4a06dc59b16f8bd03fb376126ed679e0\transformed\firebase-common-21.0.0\AndroidManifest.xml:25:13-72
+	android:exported
+		ADDED from [com.google.firebase:firebase-common:21.0.0] C:\Users\oscar\.gradle\caches\transforms-3\4a06dc59b16f8bd03fb376126ed679e0\transformed\firebase-common-21.0.0\AndroidManifest.xml:27:13-37
+	android:directBootAware
+		ADDED from [com.google.firebase:firebase-common:21.0.0] C:\Users\oscar\.gradle\caches\transforms-3\4a06dc59b16f8bd03fb376126ed679e0\transformed\firebase-common-21.0.0\AndroidManifest.xml:26:13-43
+	android:initOrder
+		ADDED from [com.google.firebase:firebase-common:21.0.0] C:\Users\oscar\.gradle\caches\transforms-3\4a06dc59b16f8bd03fb376126ed679e0\transformed\firebase-common-21.0.0\AndroidManifest.xml:28:13-36
+	android:name
+		ADDED from [com.google.firebase:firebase-common:21.0.0] C:\Users\oscar\.gradle\caches\transforms-3\4a06dc59b16f8bd03fb376126ed679e0\transformed\firebase-common-21.0.0\AndroidManifest.xml:24:13-77
+meta-data#com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar
+ADDED from [com.google.firebase:firebase-common:21.0.0] C:\Users\oscar\.gradle\caches\transforms-3\4a06dc59b16f8bd03fb376126ed679e0\transformed\firebase-common-21.0.0\AndroidManifest.xml:35:13-37:85
+	android:value
+		ADDED from [com.google.firebase:firebase-common:21.0.0] C:\Users\oscar\.gradle\caches\transforms-3\4a06dc59b16f8bd03fb376126ed679e0\transformed\firebase-common-21.0.0\AndroidManifest.xml:37:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-common:21.0.0] C:\Users\oscar\.gradle\caches\transforms-3\4a06dc59b16f8bd03fb376126ed679e0\transformed\firebase-common-21.0.0\AndroidManifest.xml:36:17-109
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\oscar\.gradle\caches\transforms-3\a9285a9f62b7e6867c3cd91cb9659102\transformed\emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\oscar\.gradle\caches\transforms-3\25812f119905a53ad1b78132c795ad80\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\oscar\.gradle\caches\transforms-3\25812f119905a53ad1b78132c795ad80\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\oscar\.gradle\caches\transforms-3\148beae52568cee0d1c73577812ebf6a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\oscar\.gradle\caches\transforms-3\148beae52568cee0d1c73577812ebf6a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\oscar\.gradle\caches\transforms-3\104345d9ad88faa422b9536bf50f6847\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\oscar\.gradle\caches\transforms-3\104345d9ad88faa422b9536bf50f6847\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\oscar\.gradle\caches\transforms-3\a9285a9f62b7e6867c3cd91cb9659102\transformed\emoji2-1.2.0\AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\oscar\.gradle\caches\transforms-3\a9285a9f62b7e6867c3cd91cb9659102\transformed\emoji2-1.2.0\AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\oscar\.gradle\caches\transforms-3\a9285a9f62b7e6867c3cd91cb9659102\transformed\emoji2-1.2.0\AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\oscar\.gradle\caches\transforms-3\a9285a9f62b7e6867c3cd91cb9659102\transformed\emoji2-1.2.0\AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\oscar\.gradle\caches\transforms-3\a9285a9f62b7e6867c3cd91cb9659102\transformed\emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\oscar\.gradle\caches\transforms-3\a9285a9f62b7e6867c3cd91cb9659102\transformed\emoji2-1.2.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\oscar\.gradle\caches\transforms-3\a9285a9f62b7e6867c3cd91cb9659102\transformed\emoji2-1.2.0\AndroidManifest.xml:30:17-75
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\oscar\.gradle\caches\transforms-3\25812f119905a53ad1b78132c795ad80\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\oscar\.gradle\caches\transforms-3\25812f119905a53ad1b78132c795ad80\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\oscar\.gradle\caches\transforms-3\25812f119905a53ad1b78132c795ad80\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:30:17-78
+uses-library#android.ext.adservices
+ADDED from [androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] C:\Users\oscar\.gradle\caches\transforms-3\d9f73a444cae873fbd0eb4e38777fe96\transformed\ads-adservices-1.0.0-beta05\AndroidManifest.xml:23:9-25:40
+	android:required
+		ADDED from [androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] C:\Users\oscar\.gradle\caches\transforms-3\d9f73a444cae873fbd0eb4e38777fe96\transformed\ads-adservices-1.0.0-beta05\AndroidManifest.xml:25:13-37
+	android:name
+		ADDED from [androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] C:\Users\oscar\.gradle\caches\transforms-3\d9f73a444cae873fbd0eb4e38777fe96\transformed\ads-adservices-1.0.0-beta05\AndroidManifest.xml:24:13-50
+activity#com.google.android.gms.common.api.GoogleApiActivity
+ADDED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\oscar\.gradle\caches\transforms-3\26539de5f516dca10cc12669e61639cd\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:9-173
+	android:exported
+		ADDED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\oscar\.gradle\caches\transforms-3\26539de5f516dca10cc12669e61639cd\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:146-170
+	android:theme
+		ADDED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\oscar\.gradle\caches\transforms-3\26539de5f516dca10cc12669e61639cd\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:86-145
+	android:name
+		ADDED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\oscar\.gradle\caches\transforms-3\26539de5f516dca10cc12669e61639cd\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:19-85
+meta-data#com.google.android.gms.version
+ADDED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\oscar\.gradle\caches\transforms-3\f98422aac135ffb0147846d518093662\transformed\play-services-basement-18.4.0\AndroidManifest.xml:6:9-122
+	android:value
+		ADDED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\oscar\.gradle\caches\transforms-3\f98422aac135ffb0147846d518093662\transformed\play-services-basement-18.4.0\AndroidManifest.xml:6:66-119
+	android:name
+		ADDED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\oscar\.gradle\caches\transforms-3\f98422aac135ffb0147846d518093662\transformed\play-services-basement-18.4.0\AndroidManifest.xml:6:20-65
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] C:\Users\oscar\.gradle\caches\transforms-3\9bcbeb43b6897b109dbbd65ec6d4b6f4\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.12.0] C:\Users\oscar\.gradle\caches\transforms-3\9bcbeb43b6897b109dbbd65ec6d4b6f4\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.12.0] C:\Users\oscar\.gradle\caches\transforms-3\9bcbeb43b6897b109dbbd65ec6d4b6f4\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+permission#com.SOSteamos.androidapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] C:\Users\oscar\.gradle\caches\transforms-3\9bcbeb43b6897b109dbbd65ec6d4b6f4\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.12.0] C:\Users\oscar\.gradle\caches\transforms-3\9bcbeb43b6897b109dbbd65ec6d4b6f4\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.12.0] C:\Users\oscar\.gradle\caches\transforms-3\9bcbeb43b6897b109dbbd65ec6d4b6f4\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] C:\Users\oscar\.gradle\caches\transforms-3\9bcbeb43b6897b109dbbd65ec6d4b6f4\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.12.0] C:\Users\oscar\.gradle\caches\transforms-3\9bcbeb43b6897b109dbbd65ec6d4b6f4\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+uses-permission#com.SOSteamos.androidapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] C:\Users\oscar\.gradle\caches\transforms-3\9bcbeb43b6897b109dbbd65ec6d4b6f4\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.12.0] C:\Users\oscar\.gradle\caches\transforms-3\9bcbeb43b6897b109dbbd65ec6d4b6f4\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\oscar\.gradle\caches\transforms-3\148beae52568cee0d1c73577812ebf6a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\oscar\.gradle\caches\transforms-3\148beae52568cee0d1c73577812ebf6a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\oscar\.gradle\caches\transforms-3\148beae52568cee0d1c73577812ebf6a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\oscar\.gradle\caches\transforms-3\148beae52568cee0d1c73577812ebf6a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\oscar\.gradle\caches\transforms-3\148beae52568cee0d1c73577812ebf6a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\oscar\.gradle\caches\transforms-3\148beae52568cee0d1c73577812ebf6a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\oscar\.gradle\caches\transforms-3\148beae52568cee0d1c73577812ebf6a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\oscar\.gradle\caches\transforms-3\148beae52568cee0d1c73577812ebf6a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\oscar\.gradle\caches\transforms-3\148beae52568cee0d1c73577812ebf6a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\oscar\.gradle\caches\transforms-3\148beae52568cee0d1c73577812ebf6a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\oscar\.gradle\caches\transforms-3\148beae52568cee0d1c73577812ebf6a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\oscar\.gradle\caches\transforms-3\148beae52568cee0d1c73577812ebf6a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\oscar\.gradle\caches\transforms-3\148beae52568cee0d1c73577812ebf6a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\oscar\.gradle\caches\transforms-3\148beae52568cee0d1c73577812ebf6a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\oscar\.gradle\caches\transforms-3\148beae52568cee0d1c73577812ebf6a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\oscar\.gradle\caches\transforms-3\148beae52568cee0d1c73577812ebf6a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\oscar\.gradle\caches\transforms-3\148beae52568cee0d1c73577812ebf6a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\oscar\.gradle\caches\transforms-3\148beae52568cee0d1c73577812ebf6a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\oscar\.gradle\caches\transforms-3\148beae52568cee0d1c73577812ebf6a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\oscar\.gradle\caches\transforms-3\148beae52568cee0d1c73577812ebf6a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\oscar\.gradle\caches\transforms-3\148beae52568cee0d1c73577812ebf6a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
+activity#com.google.android.play.core.common.PlayCoreDialogWrapperActivity
+ADDED from [com.google.android.play:core-common:2.0.3] C:\Users\oscar\.gradle\caches\transforms-3\98945492e03663d1a7ac65879ff9efcf\transformed\core-common-2.0.3\AndroidManifest.xml:14:9-18:65
+	android:stateNotNeeded
+		ADDED from [com.google.android.play:core-common:2.0.3] C:\Users\oscar\.gradle\caches\transforms-3\98945492e03663d1a7ac65879ff9efcf\transformed\core-common-2.0.3\AndroidManifest.xml:17:13-42
+	android:exported
+		ADDED from [com.google.android.play:core-common:2.0.3] C:\Users\oscar\.gradle\caches\transforms-3\98945492e03663d1a7ac65879ff9efcf\transformed\core-common-2.0.3\AndroidManifest.xml:16:13-37
+	android:theme
+		ADDED from [com.google.android.play:core-common:2.0.3] C:\Users\oscar\.gradle\caches\transforms-3\98945492e03663d1a7ac65879ff9efcf\transformed\core-common-2.0.3\AndroidManifest.xml:18:13-62
+	android:name
+		ADDED from [com.google.android.play:core-common:2.0.3] C:\Users\oscar\.gradle\caches\transforms-3\98945492e03663d1a7ac65879ff9efcf\transformed\core-common-2.0.3\AndroidManifest.xml:15:13-93

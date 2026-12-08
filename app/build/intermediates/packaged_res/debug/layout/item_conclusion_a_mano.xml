@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="14dp"
+    app:cardBackgroundColor="@color/steam_card_surface"
+    app:cardCornerRadius="14dp"
+    app:cardElevation="3dp"
+    app:strokeColor="@color/steam_card_stroke"
+    app:strokeWidth="1dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Cabecera: Avatar, Nombre, Rol y Fecha -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:id="@+id/ivAvatarConclusionMano"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:src="@drawable/ic_account_circle_24dp"
+                app:tint="@color/steam_cyan_accent"
+                android:contentDescription="Avatar Integrante" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/tvNombreConclusionMano"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Nombre del Integrante"
+                    android:textColor="@color/steam_text_primary"
+                    android:textSize="15.5sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tvRolConclusionMano"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:text="Integrante de la Brigada"
+                    android:textColor="@color/steam_cyan_accent"
+                    android:textSize="12sp" />
+
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/tvFechaConclusionMano"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_steam_badge"
+                android:paddingHorizontal="6dp"
+                android:paddingVertical="3dp"
+                android:text="16 Oct 2026"
+                android:textColor="@color/steam_text_muted"
+                android:textSize="10sp" />
+
+        </LinearLayout>
+
+        <!-- Observaciones / Comentario de la conclusión -->
+        <TextView
+            android:id="@+id/tvObservacionesConclusionMano"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:lineSpacingExtra="3dp"
+            android:text="Documento escaneado de conclusión individual a mano."
+            android:textColor="@color/steam_text_secondary"
+            android:textSize="13sp" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginVertical="10dp"
+            android:background="@color/steam_divider" />
+
+        <!-- Tarjeta del Documento Adjunto -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardBackgroundColor="@color/steam_navy_canvas"
+            app:cardCornerRadius="10dp"
+            app:cardElevation="0dp"
+            app:strokeColor="@color/steam_card_stroke"
+            app:strokeWidth="1dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:padding="12dp">
+
+                <ImageView
+                    android:layout_width="32dp"
+                    android:layout_height="32dp"
+                    android:src="@drawable/ic_picture_as_pdf_24dp"
+                    app:tint="@color/steam_cyan_accent"
+                    android:contentDescription="Icono PDF" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="10dp"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/tvDocumentoNombre"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:ellipsize="middle"
+                        android:singleLine="true"
+                        android:text="Conclusion_A_Mano.pdf"
+                        android:textColor="@color/steam_text_primary"
+                        android:textSize="13sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="1dp"
+                        android:text="1 Documento a mano por usuario"
+                        android:textColor="@color/steam_online_green"
+                        android:textSize="11sp" />
+
+                </LinearLayout>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnAbrirDocumento"
+                    style="@style/Widget.Material3.Button.TonalButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="38dp"
+                    android:layout_marginStart="8dp"
+                    android:text="@string/btn_ver_documento"
+                    android:textColor="@color/steam_text_primary"
+                    android:textSize="11.5sp"
+                    app:backgroundTint="@color/steam_action_blue"
+                    app:cornerRadius="8dp"
+                    app:icon="@drawable/ic_open_in_browser_24dp"
+                    app:iconSize="14dp"
+                    app:iconTint="@color/steam_text_primary" />
+
+            </LinearLayout>
+
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Botones de Accion: Reemplazar / Eliminar -->
+        <LinearLayout
+            android:id="@+id/layoutAccionesConclusionMano"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:gravity="end"
+            android:orientation="horizontal">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnEditarConclusionMano"
+                style="@style/Widget.Material3.Button.TextButton"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:text="@string/btn_reemplazar_documento"
+                android:textColor="@color/steam_cyan_accent"
+                android:textSize="12sp"
+                app:icon="@drawable/ic_edit_24dp"
+                app:iconSize="14dp"
+                app:iconTint="@color/steam_cyan_accent" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnEliminarConclusionMano"
+                style="@style/Widget.Material3.Button.TextButton"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:text="Eliminar"
+                android:textColor="@color/steam_red_delete"
+                android:textSize="12sp"
+                app:icon="@drawable/ic_delete_24dp"
+                app:iconSize="14dp"
+                app:iconTint="@color/steam_red_delete" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</com.google.android.material.card.MaterialCardView>

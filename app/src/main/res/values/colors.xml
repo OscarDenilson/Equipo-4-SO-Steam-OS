@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ======================================================== -->
+    <!--  Paleta Oficial de Colores Steam / SteamOS                -->
+    <!-- ======================================================== -->
+    <!-- Fondos oscuros distintivos de Steam -->
+    <color name="steam_dark_bg">#171A21</color>
+    <color name="steam_navy_canvas">#1B2838</color>
+    <color name="steam_card_surface">#212D3D</color>
+    <color name="steam_slate_variant">#2A475E</color>
+    <color name="steam_appbar">#171A21</color>
+
+    <!-- Acentos y Colores de Marca Steam -->
+    <color name="steam_cyan_accent">#66C0F4</color>
+    <color name="steam_action_blue">#1A9FFF</color>
+    <color name="steam_action_blue_dark">#1070B8</color>
+    <color name="steam_online_green">#A4D007</color>
+    <color name="steam_green_dark">#4C6B22</color>
+
+    <!-- Tipografía y Textos Steam -->
+    <color name="steam_text_primary">#FFFFFF</color>
+    <color name="steam_text_secondary">#C7D5E0</color>
+    <color name="steam_text_muted">#8F98A0</color>
+    <color name="steam_red_delete">#E04040</color>
+
+    <!-- Bordes y Separadores -->
+    <color name="steam_card_stroke">#324860</color>
+    <color name="steam_divider">#2A3E54</color>
+
+    <!-- ======================================================== -->
+    <!--  Mapeo Semántico Material Design 3 (Tema Steam)          -->
+    <!-- ======================================================== -->
+    <!-- Primario: Azul interactivo Steam Deck / Store -->
+    <color name="primary">#1A9FFF</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="primary_container">#2A475E</color>
+    <color name="on_primary_container">#66C0F4</color>
+
+    <!-- Secundario: Cyan icónico de Steam -->
+    <color name="secondary">#66C0F4</color>
+    <color name="on_secondary">#171A21</color>
+    <color name="secondary_container">#1B364A</color>
+    <color name="on_secondary_container">#C7E7FF</color>
+
+    <!-- Terciario: Verde Steam 'En línea' / 'Jugando' -->
+    <color name="tertiary">#A4D007</color>
+    <color name="on_tertiary">#171A21</color>
+    <color name="tertiary_container">#253B13</color>
+    <color name="on_tertiary_container">#DCF763</color>
+
+    <!-- Fondos y Superficies -->
+    <color name="background">#171A21</color>
+    <color name="on_background">#FFFFFF</color>
+    <color name="surface">#1B2838</color>
+    <color name="on_surface">#FFFFFF</color>
+    <color name="surface_variant">#212D3D</color>
+    <color name="on_surface_variant">#C7D5E0</color>
+    <color name="outline">#324860</color>
+
+    <!-- Acentos y utilidades existentes -->
+    <color name="card_stroke">#324860</color>
+    <color name="text_muted">#8F98A0</color>
+    <color name="status_bar_color">#171A21</color>
+</resources>

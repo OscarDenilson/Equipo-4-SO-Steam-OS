@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Permiso de Internet requerido por Firebase -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <!-- Permisos de lectura para selección de archivos -->
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"
+        android:maxSdkVersion="32" />
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@drawable/steam_logo"
+        android:label="@string/app_name"
+        android:roundIcon="@drawable/steam_logo"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AndroidApp">
+
+        <!-- Pantalla de Portada: es la actividad lanzadora principal -->
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true"
+            android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Menú de Autenticación (Iniciar Sesión / Registrarse) -->
+        <activity
+            android:name=".AuthMenuActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+
+        <!-- Pantalla de Inicio de Sesión -->
+        <activity
+            android:name=".LoginActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+
+        <!-- Pantalla de Registro de Cuenta -->
+        <activity
+            android:name=".RegisterActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+
+        <!-- Actividad Principal (accesible tras iniciar sesión) -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+
+        <!-- Módulo: Integrantes (Tabla de miembros del equipo) -->
+        <activity
+            android:name=".IntegrantesActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+
+        <!-- Módulo: Detalle de Integrante (Actividades individuales) -->
+        <activity
+            android:name=".DetalleIntegranteActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+
+        <!-- Módulo: Fundamentales del equipo -->
+        <activity
+            android:name=".FundamentalesActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+
+        <!-- Módulo: Proyecto (Pendiente) -->
+        <activity
+            android:name=".ProyectoActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+
+        <!-- Módulo: Introducción del Proyecto -->
+        <activity
+            android:name=".IntroduccionActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+
+        <!-- Módulo: Conclusiones (General y Personales) -->
+        <activity
+            android:name=".ConclusionesActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+
+        <!-- Módulo: Referencias Bibliográficas (Libros de texto en Formato APA) -->
+        <activity
+            android:name=".ReferenciasActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+
+    </application>
+
+
+</manifest>

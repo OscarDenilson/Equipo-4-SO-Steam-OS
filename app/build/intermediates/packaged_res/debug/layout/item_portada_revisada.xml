@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="14dp"
+    app:cardBackgroundColor="@color/steam_card_surface"
+    app:cardCornerRadius="14dp"
+    app:cardElevation="3dp"
+    app:strokeColor="@color/steam_card_stroke"
+    app:strokeWidth="1dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Fila Superior: Icono de Verificación + Título + Badge Aprobada -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:layout_width="26dp"
+                android:layout_height="26dp"
+                android:src="@drawable/ic_verified_24dp"
+                app:tint="@color/steam_online_green"
+                android:contentDescription="Portada Aprobada" />
+
+            <TextView
+                android:id="@+id/tvTituloPortada"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:layout_weight="1"
+                android:text="Portada Oficial - Sistemas Operativos"
+                android:textColor="@color/steam_text_primary"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvBadgeCalificacion"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:background="@drawable/bg_badge_green"
+                android:paddingHorizontal="8dp"
+                android:paddingVertical="3dp"
+                android:text="APROBADA"
+                android:textColor="@color/steam_online_green"
+                android:textSize="10sp"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+        <!-- Actividad Asociada -->
+        <TextView
+            android:id="@+id/tvActividadPortada"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="Actividad: Fundamental 1 - Arquitectura"
+            android:textColor="@color/steam_cyan_accent"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+        <!-- Metadatos de Revisión -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/tvFechaRevisionPortada"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Revisión: 28 de Agosto, 2026"
+                android:textColor="@color/steam_text_secondary"
+                android:textSize="12sp" />
+
+            <TextView
+                android:id="@+id/tvRevisorPortada"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Revisor: Docente Titular"
+                android:textColor="@color/steam_text_muted"
+                android:textSize="12sp" />
+
+        </LinearLayout>
+
+        <!-- Observaciones -->
+        <TextView
+            android:id="@+id/tvObservacionesPortada"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:lineSpacingExtra="2dp"
+            android:maxLines="2"
+            android:ellipsize="end"
+            android:text="Carátula con formato institucional oficial, datos de brigada y rúbrica aprobada."
+            android:textColor="@color/steam_text_secondary"
+            android:textSize="12.5sp" />
+
+        <!-- Contenedor Visual de la Portada (Imagen / Archivo) -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/cardThumbnailPortada"
+            android:layout_width="match_parent"
+            android:layout_height="160dp"
+            android:layout_marginTop="10dp"
+            android:visibility="gone"
+            app:cardCornerRadius="8dp"
+            app:cardElevation="0dp"
+            app:strokeColor="@color/steam_card_stroke"
+            app:strokeWidth="1dp">
+
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+                <ImageView
+                    android:id="@+id/ivPortadaThumbnail"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:scaleType="centerCrop"
+                    android:contentDescription="Previsualización de portada" />
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="36dp"
+                    android:layout_gravity="bottom"
+                    android:background="#990E141B" />
+
+                <TextView
+                    android:id="@+id/tvThumbnailBadge"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="bottom|start"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginBottom="8dp"
+                    android:text="DOCUMENTO OFICIAL CARGADO"
+                    android:textColor="@color/steam_cyan_accent"
+                    android:textSize="10sp"
+                    android:textStyle="bold" />
+            </FrameLayout>
+
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Indicador de Documento PDF / Archivo -->
+        <LinearLayout
+            android:id="@+id/layoutEstadoPdfPortada"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/bg_table_row_selector"
+            android:gravity="center_vertical"
+            android:paddingHorizontal="10dp"
+            android:paddingVertical="6dp">
+
+            <ImageView
+                android:id="@+id/ivIconoPdfPortada"
+                android:layout_width="16dp"
+                android:layout_height="16dp"
+                android:src="@drawable/ic_picture_as_pdf_24dp"
+                app:tint="@color/steam_online_green"
+                android:contentDescription="PDF" />
+
+            <TextView
+                android:id="@+id/tvEstadoPdfPortada"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:layout_weight="1"
+                android:text="Documento de Portada disponible"
+                android:textColor="@color/steam_online_green"
+                android:textSize="12sp" />
+
+        </LinearLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginVertical="12dp"
+            android:background="@color/steam_divider" />
+
+        <!-- Botones de Acción -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnVerDetallePortada"
+                style="@style/Widget.Material3.Button.TextButton"
+                android:layout_width="wrap_content"
+                android:layout_height="38dp"
+                android:text="@string/btn_ver_detalle"
+                android:textColor="@color/steam_cyan_accent"
+                android:textSize="12sp"
+                app:icon="@drawable/ic_assignment_24dp"
+                app:iconSize="16dp"
+                app:iconTint="@color/steam_cyan_accent" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnAbrirPdfPortada"
+                style="@style/Widget.Material3.Button.TonalButton"
+                android:layout_width="wrap_content"
+                android:layout_height="38dp"
+                android:layout_marginStart="6dp"
+                android:text="Ver Portada"
+                android:textColor="@color/steam_text_primary"
+                android:textSize="12sp"
+                app:backgroundTint="@color/steam_slate_variant"
+                app:cornerRadius="8dp"
+                app:icon="@drawable/ic_picture_as_pdf_24dp"
+                app:iconSize="16dp"
+                app:iconTint="@color/steam_online_green" />
+
+            <View
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:layout_weight="1" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnEditarPortada"
+                style="@style/Widget.Material3.Button.IconButton"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                app:icon="@drawable/ic_edit_24dp"
+                app:iconTint="@color/steam_cyan_accent"
+                android:contentDescription="Editar portada"
+                android:visibility="gone" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnAdjuntarPdfPortada"
+                style="@style/Widget.Material3.Button.IconButton"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                app:icon="@drawable/ic_upload_file_24dp"
+                app:iconTint="@color/steam_action_blue"
+                android:contentDescription="Adjuntar archivo" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnEliminarPortada"
+                style="@style/Widget.Material3.Button.IconButton"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                app:icon="@drawable/ic_delete_24dp"
+                app:iconTint="@color/steam_red_delete"
+                android:contentDescription="@string/btn_eliminar" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</com.google.android.material.card.MaterialCardView>
